@@ -215,3 +215,4 @@ h2.light{color:var(--paper)}
 .film video{width:1600px;height:900px;background:#000;display:block;margin-top:-50px}
 .film .cap{position:absolute;left:160px;bottom:30px;color:#fff;display:flex;gap:22px;align-items:baseline}
 .film .cap b{font-size:34px}.film .cap span{font-size:24px;opacity:.75}
+.film .cap b{white-space:nowrap}
