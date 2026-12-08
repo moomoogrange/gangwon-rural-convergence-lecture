@@ -230,3 +230,31 @@ h2.light{color:var(--paper)}
 .shot.full img{width:100%;height:100%;object-fit:contain}
 .aha{font-size:24px;line-height:1.5;margin-top:26px;padding:20px 26px}
 .aha i{display:block;font-style:normal;margin-top:10px;padding-top:10px;border-top:1px solid rgba(168,116,26,.3);color:#1f3326;font-weight:600}
+/* ===== 움직임: 장이 열릴 때 차례로 들어온다 (인쇄·움직임 줄이기에서는 끔) ===== */
+.slide section{transform-origin:50% 50%}
+.slide.play section{animation:sIn .7s cubic-bezier(.2,.7,.2,1) both}
+.play .fx{animation-duration:.8s;animation-timing-function:cubic-bezier(.16,.84,.24,1);animation-fill-mode:both;animation-delay:var(--d,0s)}
+.play .fx-right{animation-name:fxRight}
+.play .fx-rise{animation-name:fxRise;animation-duration:1s}
+.play .fx-up{animation-name:fxUp}
+.play .fx-pop{animation-name:fxPop;animation-duration:.7s}
+.play .fx-slam{animation-name:fxSlam;animation-duration:.9s}
+.play .fx-tile{animation-name:fxTile;animation-duration:.5s}
+.play .fx-img{animation-name:fxImg;animation-duration:1.4s}
+.play .fx-fade{animation-name:fxFade;animation-duration:1.2s}
+.play .fx-kb{animation:fxKb 14s ease-out both}
+.play .fx-mark{animation:fxMark .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d,0s)}
+@keyframes sIn{from{transform:scale(1.018)}to{transform:none}}
+@keyframes fxRight{from{opacity:0;transform:translateX(-46px)}to{opacity:1;transform:none}}
+@keyframes fxRise{from{opacity:0;transform:translateY(60px);filter:blur(10px)}to{opacity:1;transform:none;filter:none}}
+@keyframes fxUp{from{opacity:0;transform:translateY(38px)}to{opacity:1;transform:none}}
+@keyframes fxPop{from{opacity:0;transform:translateY(30px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes fxSlam{0%{opacity:0;transform:scale(1.8);filter:blur(16px)}60%{opacity:1;filter:none}100%{opacity:1;transform:none}}
+@keyframes fxTile{from{opacity:0;transform:scale(.4) rotate(-12deg)}to{opacity:1;transform:none}}
+@keyframes fxImg{from{opacity:0;clip-path:inset(0 0 0 100%);transform:scale(1.08)}to{opacity:1;clip-path:inset(0 0 0 0);transform:none}}
+@keyframes fxFade{from{opacity:0}to{opacity:1}}
+@keyframes fxKb{from{transform:scale(1.12)}to{transform:scale(1)}}
+@keyframes fxMark{from{background-size:0 38%}to{background-size:100% 38%}}
+b.hl.fx-mark{background:linear-gradient(transparent 62%,rgba(143,203,119,.45) 62%) no-repeat 0 100%/100% 38%}
+@media print{.fx,.slide section,.fx-kb{animation:none!important}}
+@media(prefers-reduced-motion:reduce){.fx,.slide section,.fx-kb,.fx-mark{animation:none!important}}

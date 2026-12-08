@@ -53,7 +53,7 @@ notes = [s["note"] for s in S]
 doc = f"""<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(C.TITLE)} · {e(C.SPEAKER)}</title>
 <style>{CSS}</style></head><body>{sprite}<div id="deck">{body}</div><div id="notes"></div><div id="toc"></div>
-<div id="hint">→ 다음 · ← 이전 · N 원고 · G 목차 · F 전체화면 · P 인쇄</div>
+<div id="hint">→ 다음 · ← 이전 · N 원고 · G 목차 · F 전체화면 · R 다시 움직임 · P 인쇄</div>
 <script>const NOTES={repr(notes).replace("</", "<\\/")};
 {JS}</script></body></html>"""
 open(OUT, "w").write(doc)
