@@ -352,7 +352,17 @@ add("맺음말", f'''<section class="ink center">
     "정리하겠습니다. 6차산업 인증은 지원사업을 신청할 때 쓰시면 됩니다. 그런데 무엇을 지을 수 있고 무엇을 팔 수 있는지는 내 땅에 걸린 법이 정합니다. 처음에 떠올리신 가장 막힌 일이 어떤 땅, 어떤 법 아래 있는지부터 찾아보십시오. 혼자 어려우시면 같은 처지의 사장님들과 함께 하십시오. 저희도 그렇게 초지협회를 만들었습니다.")
 
 add("묻고 답하기", f'''<section class="cover" style="background-image:linear-gradient(180deg,rgba(20,44,32,.15) 20%,rgba(20,44,32,.92) 75%),url({PH}autumn.jpg)">
- <div class="cover-text"><h1>고맙습니다</h1><p class="sub">묻고 답하기 20분 · 12:00 식사 · 발표 화면: moomoogrange.github.io/gangwon-rural-convergence-lecture</p>
- <p class="by"><b>{SPEAKER}</b><span>moomooranch.net · choji.org</span></p></div></section>
+ <div class="cover-text"><h1>고맙습니다</h1><p class="sub">묻고 답하기 20분 · 12:00 식사</p>
+ <p class="by"><b>{SPEAKER}</b><span>moomooranch.net · choji.org</span></p></div>
+ <div class="qrpanel">
+  <div class="qr-head"><img src="assets/qr_baruch.svg" alt=""><div><em>지금 휴대폰으로 써 보십시오</em><h3>바룩</h3><p>서류를 직접 내도록 돕는 AI 에이전트 · 무료</p></div></div>
+  <ol class="qsteps">
+   <li><b>QR로 열기</b>baruch-ebon.vercel.app</li>
+   <li><b>내 AI에 연결</b>Claude·ChatGPT 설정 → 커넥터 → 커스텀 커넥터 추가 → <code>baruch-ebon.vercel.app/mcp</code></li>
+   <li><b>말로 묻기</b>"바룩으로 도와줘. 우리 땅에 가공장을 지을 수 있나요?"</li>
+  </ol>
+  <p class="qfine">법률 자문이 아닙니다. 내기 전에 현행 조문과 관청 안내를 확인하십시오. 요금제에 따라 커넥터 메뉴가 다를 수 있습니다.</p>
+  <div class="qr-deck"><img src="assets/qr_deck.svg" alt=""><span>오늘 발표 화면 다시 보기</span></div>
+ </div></section>
  <div class="cover-band">{frieze(LAND_RUN, "land")}</div>''',
-    "들어 주셔서 고맙습니다. 이제 20분 동안 묻고 답하겠습니다. 처음에 떠올리신 가장 막힌 일을 말씀해 주시면, 그 일이 어떤 법 아래 있는지 같이 찾아보겠습니다. 사업마다 사정이 다른 이야기는 점심 자리에서 더 나눠도 좋습니다. 오늘 화면은 이 주소에서 다시 보실 수 있습니다.")
+    "들어 주셔서 고맙습니다. 이제 20분 동안 묻고 답하겠습니다. 처음에 떠올리신 가장 막힌 일을 말씀해 주시면, 그 일이 어떤 법 아래 있는지 같이 찾아보겠습니다. 사업마다 사정이 다른 이야기는 점심 자리에서 더 나눠도 좋습니다. 오늘 화면은 이 주소에서 다시 보실 수 있습니다. 오른쪽 QR은 제가 만든 바룩이라는 에이전트입니다. 법무사나 행정사 없이 서류를 직접 내실 수 있게 절차와 서식을 찾고, 내기 전에 두 번 더 봐 줍니다. 쓰고 계신 Claude나 ChatGPT의 커넥터에 주소 하나만 넣으면 됩니다. 지금 휴대폰으로 열어서, 오늘 떠올리신 막힌 일을 그대로 물어보십시오. 연결이 안 되시는 분은 손 들어 주시면 같이 해 보겠습니다. 다만 법률 자문은 아니니, 내기 전에는 꼭 현행 조문과 관청에 확인하십시오.")

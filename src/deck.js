@@ -9,7 +9,7 @@ function fit(){const s=Math.min(innerWidth/1920,innerHeight/1080);deck.style.tra
 const FX=[
  ['.kicker','fx-right'],['h1,h2','fx-rise'],['.big-num','fx-slam'],
  ['.card,.fac-row>*,.law,.law2,.ex,.result,.aha,.facts>div,.now3>figure,.mach>figure,.cols3>*,.psteps>li,.vs>*,.ppl>*,.quote,.film,.five>*,.ftbl tr,.tt>div','fx-pop'],
- ['.lead,.sub,.by,.cap,.fine,.who,.dv-text>p,li','fx-up'],
+ ['.qrpanel','fx-pop'],['.lead,.sub,.by,.cap,.fine,.who,.dv-text>p,li','fx-up'],
  ['.shot:not(.full)>img','fx-kb'],['.sp-photo','fx-img'],['.shot.full>img','fx-fade'],
  ['.split img,.twocol img,.pic','fx-img'],['b.hl','fx-mark']];
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;

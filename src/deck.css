@@ -266,3 +266,20 @@ b.hl.fx-mark{background:linear-gradient(transparent 62%,rgba(143,203,119,.45) 62
 @media print{.stepped>*{opacity:1!important;transform:none!important;filter:none!important;box-shadow:none!important}.stepcount{display:none}}
 .stepped>i:not(.shown){opacity:0;transform:none;filter:none}
 .stepped>i:has(+.shown){opacity:1}
+/* 마지막 장: 바룩 QR 안내 */
+.cover .cover-text{max-width:900px}
+.qrpanel{position:absolute;right:90px;top:90px;width:760px;background:rgba(247,245,241,.97);border-radius:18px;padding:34px 38px 30px;box-shadow:0 20px 60px rgba(0,0,0,.35);color:#1E2A44}
+.qr-head{display:flex;gap:30px;align-items:center}
+.qr-head img{width:230px;height:230px;border-radius:10px;flex:none;border:2px solid rgba(30,42,68,.15)}
+.qr-head em{font-style:normal;font-size:22px;font-weight:700;color:#C4452F;letter-spacing:.04em}
+.qr-head h3{font-family:G;font-size:66px;line-height:1.1;margin:6px 0 8px;color:#1E2A44}
+.qr-head p{font-size:24px;line-height:1.4;color:#34425F}
+.qsteps{list-style:none;margin:26px 0 0;padding:0;counter-reset:q}
+.qsteps li{counter-increment:q;position:relative;padding:0 0 16px 58px;font-size:23px;line-height:1.45;color:#34425F}
+.qsteps li:before{content:counter(q);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:#1E2A44;color:#fff;font-size:21px;display:flex;align-items:center;justify-content:center}
+.qsteps b{display:block;font-size:26px;color:#1E2A44}
+.qsteps code{font-family:ui-monospace,Menlo,monospace;font-size:21px;background:#DEE3EE;padding:1px 8px;border-radius:5px;color:#1E2A44}
+.qfine{font-size:18px;color:#4B5978;line-height:1.45;border-top:1px solid rgba(30,42,68,.16);padding-top:14px}
+.qr-deck{display:flex;align-items:center;gap:16px;margin-top:16px}
+.qr-deck img{width:86px;height:86px;border-radius:6px}
+.qr-deck span{font-size:20px;color:#34425F}
