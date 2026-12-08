@@ -283,3 +283,4 @@ b.hl.fx-mark{background:linear-gradient(transparent 62%,rgba(143,203,119,.45) 62
 .qr-deck{display:flex;align-items:center;gap:16px;margin-top:16px}
 .qr-deck img{width:86px;height:86px;border-radius:6px}
 .qr-deck span{font-size:20px;color:#34425F}
+.qsteps code{white-space:nowrap;display:inline-block;margin-top:4px}

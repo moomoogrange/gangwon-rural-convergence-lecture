@@ -355,14 +355,14 @@ add("묻고 답하기", f'''<section class="cover" style="background-image:linea
  <div class="cover-text"><h1>고맙습니다</h1><p class="sub">묻고 답하기 20분 · 12:00 식사</p>
  <p class="by"><b>{SPEAKER}</b><span>moomooranch.net · choji.org</span></p></div>
  <div class="qrpanel">
-  <div class="qr-head"><img src="assets/qr_baruch.svg" alt=""><div><em>지금 휴대폰으로 써 보십시오</em><h3>바룩</h3><p>서류를 직접 내도록 돕는 AI 에이전트 · 무료</p></div></div>
+  <div class="qr-head"><img src="assets/qr_baruch.svg" alt=""><div><em>QR을 찍어 두셨다가 컴퓨터에서</em><h3>바룩</h3><p>서류를 직접 내도록 돕는 AI 에이전트 · 무료</p></div></div>
   <ol class="qsteps">
-   <li><b>QR로 열기</b>baruch-ebon.vercel.app</li>
-   <li><b>내 AI에 연결</b>Claude·ChatGPT 설정 → 커넥터 → 커스텀 커넥터 추가 → <code>baruch-ebon.vercel.app/mcp</code></li>
-   <li><b>말로 묻기</b>"바룩으로 도와줘. 우리 땅에 가공장을 지을 수 있나요?"</li>
+   <li><b>컴퓨터로 Claude 열기</b>claude.ai 또는 Claude 데스크톱 앱 (무료 요금제도 됩니다)</li>
+   <li><b>커넥터 추가</b>설정 → 커넥터 → 추가 → 커스텀에 주소 붙여 넣기<br><code>baruch-ebon.vercel.app/mcp</code></li>
+   <li><b>말로 묻기</b>"바룩으로 도와줘. 우리 땅에 가공장을 지을 수 있나요?"<br>한 번 연결하면 휴대폰 Claude 앱에서도 씁니다</li>
   </ol>
-  <p class="qfine">법률 자문이 아닙니다. 내기 전에 현행 조문과 관청 안내를 확인하십시오. 요금제에 따라 커넥터 메뉴가 다를 수 있습니다.</p>
+  <p class="qfine">ChatGPT는 유료 요금제의 웹에서만 연결됩니다. 법률 자문이 아닙니다. 내기 전에 현행 조문과 관청 안내를 확인하십시오.</p>
   <div class="qr-deck"><img src="assets/qr_deck.svg" alt=""><span>오늘 발표 화면 다시 보기</span></div>
  </div></section>
  <div class="cover-band">{frieze(LAND_RUN, "land")}</div>''',
-    "들어 주셔서 고맙습니다. 이제 20분 동안 묻고 답하겠습니다. 처음에 떠올리신 가장 막힌 일을 말씀해 주시면, 그 일이 어떤 법 아래 있는지 같이 찾아보겠습니다. 사업마다 사정이 다른 이야기는 점심 자리에서 더 나눠도 좋습니다. 오늘 화면은 이 주소에서 다시 보실 수 있습니다. 오른쪽 QR은 제가 만든 바룩이라는 에이전트입니다. 법무사나 행정사 없이 서류를 직접 내실 수 있게 절차와 서식을 찾고, 내기 전에 두 번 더 봐 줍니다. 쓰고 계신 Claude나 ChatGPT의 커넥터에 주소 하나만 넣으면 됩니다. 지금 휴대폰으로 열어서, 오늘 떠올리신 막힌 일을 그대로 물어보십시오. 연결이 안 되시는 분은 손 들어 주시면 같이 해 보겠습니다. 다만 법률 자문은 아니니, 내기 전에는 꼭 현행 조문과 관청에 확인하십시오.")
+    "들어 주셔서 고맙습니다. 이제 20분 동안 묻고 답하겠습니다. 처음에 떠올리신 가장 막힌 일을 말씀해 주시면, 그 일이 어떤 법 아래 있는지 같이 찾아보겠습니다. 사업마다 사정이 다른 이야기는 점심 자리에서 더 나눠도 좋습니다. 오늘 화면은 이 주소에서 다시 보실 수 있습니다. 오른쪽 QR은 제가 만든 바룩이라는 에이전트입니다. 법무사나 행정사 없이 서류를 직접 내실 수 있게 절차와 서식을 찾고, 내기 전에 두 번 더 봐 줍니다. 연결은 컴퓨터에서 한 번만 하시면 됩니다. Claude 설정의 커넥터에 주소 하나를 넣으면 되고, 무료 요금제로도 됩니다. 한 번 연결해 두시면 휴대폰 Claude 앱에서도 쓰실 수 있습니다. 지금 QR을 찍어 두시고 집에 가셔서 연결해 보십시오. 오늘은 제 컴퓨터로 한 분의 막힌 일을 직접 물어보면서 보여 드리겠습니다. 다만 법률 자문은 아니니, 내기 전에는 꼭 현행 조문과 관청에 확인하십시오.")
