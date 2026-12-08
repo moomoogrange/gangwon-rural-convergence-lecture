@@ -216,3 +216,7 @@ h2.light{color:var(--paper)}
 .film .cap{position:absolute;left:160px;bottom:30px;color:#fff;display:flex;gap:22px;align-items:baseline}
 .film .cap b{font-size:34px}.film .cap span{font-size:24px;opacity:.75}
 .film .cap b{white-space:nowrap}
+.ani6{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+.ani6 figure{margin:0}
+.ani6 .pic{height:300px;border-radius:10px;background-size:cover}
+.ani6 figcaption{font-size:24px;margin-top:8px;color:#3d4a40}

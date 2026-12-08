@@ -105,8 +105,9 @@ add("60년 된 목장", shot("r1975", "1964년, 젖소 두 마리에서 시작�
 add("1장 · 이것저것 해 봤습니다", divider("01", "이것저것<br>해 봤습니다", "2023년부터", LAND_GRID, "land"),
     "첫 번째 이야기입니다.")
 
-add("말도, 양도, 토끼도", shot("sheep", "말도, 양도, 토끼도 키워 봤습니다", "무엇이 이 땅과 우리에게 맞는지는 해 보고 나서야 알았습니다"),
-    "2023년부터 2024년까지 말, 양, 토끼, 한우 등을 키워 보며 융복합산업에 맞는 가축을 찾으려고 다양한 시도를 해 보았습니다. 체험 손님이 좋아할 것 같았고, 초지를 다르게 써 볼 수 있을 것 같았습니다. 해 보니 가축마다 필요한 울타리, 먹이, 손길, 그리고 따라오는 허가와 신고가 다 달랐습니다. 무엇이 이 땅과 지금의 우리에게 맞는지는 해 보고 나서야 알았습니다. 그 시도들이 헛것은 아니었습니다. 다 해 보고 나서 2025년에 저지 젖소와 유가공에 힘을 모으기로 정할 수 있었습니다.")
+add("말도, 양도, 토끼도", f'''<section class="paper">{head("2023 ~ 2025 · 키워 본 가축", "말도, 양도, 토끼도 키워 봤습니다")}
+ <div class="ani6"><figure><div class="pic" style="background-image:url(assets/animals/horse_barn.jpg);background-position:center"></div><figcaption>말</figcaption></figure><figure><div class="pic" style="background-image:url(assets/animals/sheep.jpg);background-position:40% center"></div><figcaption>면양</figcaption></figure><figure><div class="pic" style="background-image:url(assets/animals/turkey.jpg);background-position:center 58%"></div><figcaption>칠면조</figcaption></figure><figure><div class="pic" style="background-image:url(assets/animals/chicken.jpg);background-position:center 40%"></div><figcaption>닭</figcaption></figure><figure><div class="pic" style="background-image:url(assets/animals/rabbit.jpg);background-position:center"></div><figcaption>토끼</figcaption></figure><figure><div class="pic" style="background-image:url(assets/animals/horse_field.jpg);background-position:center 52%"></div><figcaption>초지 위의 말</figcaption></figure></div></section>''',
+    "2023년부터 2025년까지 한우와 함께 말, 면양, 칠면조, 닭, 토끼를 키워 보며 융복합산업에 맞는 가축을 찾으려고 다양한 시도를 해 보았습니다. 체험 손님이 좋아할 것 같았고, 초지를 다르게 써 볼 수 있을 것 같았습니다. 해 보니 가축마다 필요한 울타리, 먹이, 손길, 그리고 따라오는 허가와 신고가 다 달랐습니다. 무엇이 이 땅과 지금의 우리에게 맞는지는 해 보고 나서야 알았습니다. 그 시도들이 헛것은 아니었습니다. 다 해 보고 나서 2025년에 저지 젖소와 유가공에 힘을 모으기로 정할 수 있었습니다.")
 
 add("한우에서 저지 젖소로", split("grazing", "2025 · 축종 변경", "한우에서<br>저지 젖소로 바꿨습니다",
     '''<ul style="margin-top:30px">
