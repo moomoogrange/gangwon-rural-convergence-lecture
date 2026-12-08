@@ -178,6 +178,59 @@ add("유가공 체험시설", f'''<section class="paper"><div class="twocol"><di
  <div><img src="{PH}plan.jpg" alt="" style="width:100%;border-radius:12px;border:2px solid var(--rule);background:#fff"><p class="fine" style="margin-top:12px">유가공 체험시설 평면도 (설계 진행 중)</p></div></div>{frieze(FARM_RUN)}</section>''',
     "그래서 저희 유가공실은 체험시설로 설계하고 있습니다. 솔직히 말씀드리면 허가는 아직 진행 중입니다. 근거 조문을 찾았다는 것이지, 다 끝났다는 이야기는 아닙니다. 방문하신 분들이 착유실 옆에서 우유가 요거트와 치즈와 버터가 되는 과정을 보고, 직접 해 볼 수 있게 합니다. 견학 복도와 견학 창, 체험실을 갖춥니다. 이름만 체험시설이 아니라, 법이 말하는 체험시설의 모습대로 짓는 것이 중요합니다. 담당 공무원이 보고 '이건 체험시설이 맞다'고 할 수 있어야 합니다.")
 
+add("마스터플랜 시설", f'''<section class="paper">{head("무무목장 마스터플랜", "초지법 시행규칙 제2조로<br>짓는 시설 여덟 동")}
+ <table class="ftbl"><tr><th>시설</th><th>제2조</th><th>구분</th><th>필지</th><th>규모</th></tr><tr><td>착유동</td><td class="fg">1호</td><td>착유실</td><td>황지동 287-71</td><td>9 × 16 m · 144㎡</td></tr><tr><td>유가공체험시설 + 치즈숙성고</td><td class="fc">2호 가목</td><td>유제품 가공 체험</td><td>황지동 287-71</td><td>11 × 36 m · 396㎡</td></tr><tr><td>창고동</td><td class="fg">1호</td><td>창고 · 차고</td><td>황지동 287-71</td><td>10 × 30 m · 300㎡</td></tr><tr><td>건초창고</td><td class="fg">1호</td><td>건초사</td><td>황지동 287-71</td><td>약 600㎡</td></tr><tr><td>직원동</td><td class="fg">1호</td><td>관리사</td><td>황지동 287-71</td><td>2층</td></tr><tr><td>퇴비 부숙동</td><td class="fg">1호</td><td>가축분뇨 처리시설</td><td>황지동 287-71</td><td>23 × 13 m · 299㎡</td></tr><tr><td>카페 겸 치즈 · 버터 판매장</td><td class="fc">2호 다목</td><td>축산물 판매시설 · 간이매점</td><td>적각동 137-63</td><td>2층 + 다락</td></tr><tr><td>킹스베리 전망대</td><td class="fc">2호 나목</td><td>축산경관시설 (조망)</td><td>황지동 287-68</td><td>9 × 15.5 m · 2층</td></tr></table>
+ <p class="fine" style="margin-top:20px">1호 시설은 고시 면적 밖이고, 2호 시설은 합쳐서 1,000㎡ 이하(농식품부 고시)에 맞추는 중입니다. 모두 실측과 인허가 전의 계획안입니다.</p></section>''',
+    "지금부터 저희 마스터플랜에서 초지법 시행규칙 제2조로 지으려는 시설을 하나씩 보여 드리겠습니다. 모두 여덟 동입니다. 착유동, 창고동, 건초창고, 직원동, 퇴비 부숙동은 1호, 가축 사육에 필요한 기본 부대시설입니다. 유가공체험시설, 카페 겸 판매장, 전망대는 2호, 체험과 경관과 간이휴게 시설입니다. 차이가 있습니다. 2호 시설은 장관 고시로 합쳐서 1,000제곱미터 이하여야 하고, 1호 시설은 그 면적에 들어가지 않습니다. 그래서 같은 유가공이라도 만드는 공간과 체험하는 공간을 어떻게 나누느냐가 설계에서 중요합니다. 지금 저희 계획은 2호 면적이 1,000제곱미터를 조금 넘어서, 면적을 세는 방법과 숙성고 크기를 다시 맞춰 보고 있습니다. 모두 실측과 인허가 전의 계획안이라는 점을 먼저 말씀드립니다.")
+
+add("착유동", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 초지법 시행규칙 제2조", "착유동")}
+ <div class="fac-row"><figure><div class="pic r"><img src="assets/plan/prod_r3_a2.jpg" alt=""></div><figcaption>생산공간 3D 모형. 착유동은 유가공체험시설과 연결 통로로 이어집니다</figcaption></figure>
+ <figure><div class="pic p"><img src="assets/plan/M-A01.jpg" alt=""></div><figcaption>평면도 A안 (착유실 · 원유실 · 기계실)</figcaption></figure></div>
+ <div class="fac-facts"><span class="law">시행규칙 제2조 1호 · 착유실</span><span>황지동 287-71</span><span>9 × 16 m · 144㎡</span><span>공사 2단계</span><span>계획안 · 실측과 인허가 전</span></div></section>''',
+    "먼저 젖을 짜는 착유동입니다. 9미터에 16미터, 144제곱미터입니다. 착유실, 원유실, 기계실로 나뉩니다. 시행규칙 제2조 1호의 착유실이라 전용이 필요 없고, 고시 면적 1,000제곱미터에도 들어가지 않습니다. 짠 우유는 연결 통로로 바로 옆 유가공체험시설로 갑니다.")
+
+add("유가공체험시설", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 초지법 시행규칙 제2조", "유가공체험시설 + 치즈숙성고")}
+ <div class="fac-row"><figure><div class="pic r"><img src="assets/plan/prod_r3_d4.jpg" alt=""></div><figcaption>3D 모형. 북쪽 끝이 치즈숙성고, 옆으로 출하 도크</figcaption></figure>
+ <figure><div class="pic p"><img src="assets/plan/P-A01.jpg" alt=""></div><figcaption>평면도 (원유 검수 → 살균 · 충진 → 치즈 · 버터 → 숙성)</figcaption></figure></div>
+ <div class="fac-facts"><span class="law2">시행규칙 제2조 2호 가목 · 유제품 가공 체험</span><span>황지동 287-71</span><span>11 × 36 m · 396㎡</span><span>공사 2단계</span><span>계획안 · 실측과 인허가 전</span></div></section>''',
+    "그 옆이 유가공체험시설과 치즈숙성고입니다. 11미터에 36미터, 396제곱미터입니다. 원유 검수에서 살균, 충진, 치즈와 버터, 숙성까지 한 방향으로 흐르게 했습니다. 2층에는 견학 통로를 두어 방문하신 분이 위에서 과정을 내려다보게 합니다. 이 건물은 2호 가목, 유제품 가공을 체험할 수 있는 시설로 계획하고 있고, 그래서 고시 면적 1,000제곱미터 안에 들어갑니다.")
+
+add("창고동", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 초지법 시행규칙 제2조", "창고동")}
+ <div class="fac-row"><figure><div class="pic r"><img src="assets/plan/prod_r3_c.jpg" alt=""></div><figcaption>3D 모형. 돌 외벽에 차량문 세 칸</figcaption></figure>
+ <figure><div class="pic p"><img src="assets/plan/W-A01.jpg" alt=""></div><figcaption>평면도 (차고 3칸 · 관제센터실 · 공구 창고 · 목공실)</figcaption></figure></div>
+ <div class="fac-facts"><span class="law">시행규칙 제2조 1호 · 창고 · 차고</span><span>황지동 287-71</span><span>10 × 30 m · 300㎡</span><span>공사 1단계</span><span>계획안 · 실측과 인허가 전</span></div></section>''',
+    "창고동은 가장 먼저 짓습니다. 10미터에 30미터, 300제곱미터입니다. 차고 세 칸, 공구 창고, 목공실, 목장을 지켜보는 관제센터실이 들어갑니다. 1호의 창고라 전용 없이 짓습니다.")
+
+add("건초창고", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 초지법 시행규칙 제2조", "건초창고")}
+ <div class="fac-row"><figure><div class="pic r"><img src="assets/plan/prod_r3_e3.jpg" alt=""></div><figcaption>3D 모형. 큰 문으로 트랙터가 드나듭니다</figcaption></figure>
+ <figure><div class="pic p"><img src="assets/plan/B-A01.jpg" alt=""></div><figcaption>평면도 (건초 자리 두 칸 · 가운데 차량 통로)</figcaption></figure></div>
+ <div class="fac-facts"><span class="law">시행규칙 제2조 1호 · 건초사</span><span>황지동 287-71</span><span>약 600㎡</span><span>공사 3단계</span><span>계획안 · 실측과 인허가 전</span></div></section>''',
+    "태백은 겨울이 여섯 달입니다. 그동안 먹일 건초를 쌓아 두는 건초창고입니다. 약 600제곱미터, 건초 자리 두 칸 사이로 트랙터가 지나갑니다. 1호의 건초사입니다.")
+
+add("직원동", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 초지법 시행규칙 제2조", "직원동")}
+ <div class="fac-row"><figure><div class="pic r"><img src="assets/plan/prod_r3_e2.jpg" alt=""></div><figcaption>3D 모형. 2층 돌집</figcaption></figure>
+ <figure><div class="pic p"><img src="assets/plan/S-A02.jpg" alt=""></div><figcaption>1층 평면도 (다목적실 · 주방 · 숙소 · 탈의실)</figcaption></figure></div>
+ <div class="fac-facts"><span class="law">시행규칙 제2조 1호 · 관리사</span><span>황지동 287-71</span><span>2층</span><span>공사 4단계</span><span>계획안 · 실측과 인허가 전</span></div></section>''',
+    "일하는 사람이 머물고 밥을 먹는 직원동입니다. 2층 돌집으로 1층에 식당을 겸한 다목적실과 주방, 2층에 숙소를 둡니다. 1호의 관리사로 계획했습니다.")
+
+add("퇴비 부숙동", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 초지법 시행규칙 제2조", "퇴비 부숙동")}
+ <div class="fac-row"><figure><div class="pic r"><img src="assets/plan/compost_t2_3.jpg" alt=""></div><figcaption>3D 모형. 지붕을 걷고 위에서 본 모습</figcaption></figure>
+ <figure><div class="pic p"><img src="assets/plan/T-A02.jpg" alt=""></div><figcaption>평면도 (갑산우사에서 밀어 넣고 서쪽으로 꺼냄)</figcaption></figure></div>
+ <div class="fac-facts"><span class="law">시행규칙 제2조 1호 · 가축분뇨 처리시설</span><span>황지동 287-71</span><span>23 × 13 m · 299㎡</span><span>우사 남쪽 벽에 붙임</span><span>계획안 · 실측과 인허가 전</span></div></section>''',
+    "퇴비 부숙동입니다. 우사 남쪽 벽에 붙여 23미터에 13미터로 짓습니다. 우사에서 분뇨를 밀어 넣으면 기계가 뒤집으며 서쪽 끝으로 보내고, 거기서 트랙터로 꺼냅니다. 다 익은 퇴비는 다시 초지로 돌아갑니다. 1호의 가축분뇨 처리시설입니다.")
+
+add("카페 겸 판매장", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 초지법 시행규칙 제2조", "카페 겸 치즈 · 버터 판매장")}
+ <div class="fac-row"><figure><div class="pic r"><img src="assets/plan/cafe_r2_1.jpg" alt=""></div><figcaption>3D 모형. 예수원 돌집 양식, 2층에서 순례길로</figcaption></figure>
+ <figure><div class="pic p"><img src="assets/plan/K-A02.jpg" alt=""></div><figcaption>1층 평면도 (유제품 판매장 · 주문 대기 홀 · 음료 제조)</figcaption></figure></div>
+ <div class="fac-facts"><span class="law2">시행규칙 제2조 2호 다목 · 축산물 판매시설 · 간이매점</span><span>적각동 137-63</span><span>2층 + 다락</span><span>방문객 공간</span><span>계획안 · 실측과 인허가 전</span></div></section>''',
+    "방문하신 분을 맞는 곳은 생산공간과 떨어진 적각동 필지에 둡니다. 소가 있는 곳과 손님이 다니는 곳을 필지로 나눈 것은 방역 때문입니다. 1층에 우리 목장 유제품 판매장을 두고, 2층에서 전망대로 가는 순례길이 시작됩니다. 2호 다목의 축산물 판매시설과 간이매점으로 계획하고 있습니다. 여기서 조심할 점이 있습니다. 같은 카페라도 휴게음식점 영업을 하면 이야기가 달라질 수 있습니다. 그래서 무엇을 팔고 어떻게 영업할지를 인허가 협의 때 먼저 확인합니다.")
+
+add("전망대", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 초지법 시행규칙 제2조", "킹스베리 전망대")}
+ <div class="fac-row"><figure><div class="pic r"><img src="assets/plan/lk_r3c_11.jpg" alt=""></div><figcaption>3D 모형. 1층은 소 대피사, 2층은 전망 공간</figcaption></figure>
+ <figure><div class="pic p"><img src="assets/plan/L-A16.jpg" alt=""></div><figcaption>1층 · 2층 평면도</figcaption></figure></div>
+ <div class="fac-facts"><span class="law2">시행규칙 제2조 2호 나목 · 축산경관시설 (조망)</span><span>황지동 287-68</span><span>9 × 15.5 m · 2층</span><span>해발 1,015 m</span><span>계획안 · 실측과 인허가 전</span></div></section>''',
+    "순례길 끝, 해발 1,015미터에 킹스베리 전망대를 둡니다. 1층은 눈비가 올 때 소가 피하는 대피사이고, 2층은 사람이 앉아 산을 바라보는 공간입니다. 아래는 소, 위는 사람입니다. 2호 나목의 축산경관시설, 조망 시설로 계획합니다.")
+
 add("초지 위의 일은 초지법", f'''<section class="ink center">
  <div class="kicker light">제가 배운 것</div>
  <div class="quote">초지 위의 일은<br><b class="hl" style="color:var(--b3)">초지법</b>이 기준입니다<small>내 땅이 어떤 법 아래 있는지 아는 것이 첫걸음</small></div>

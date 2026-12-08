@@ -185,3 +185,21 @@ h2.light{color:var(--paper)}
 .plan .ds{font-size:25px;line-height:1.35}.plan .fs img,.plan .fs .ppl{width:72px;height:72px;line-height:72px}
 .cv-logo{position:absolute;top:60px;right:80px;height:84px;z-index:3}
 .cover h1 small{font-size:.55em;margin-right:.15em}
+/* 마스터플랜 시설 (3D + 평면도) */
+.fac h2{font-size:58px}
+.fac .kicker{margin-bottom:14px}
+.fac-row{display:flex;gap:40px;margin-top:30px}
+.fac-row figure{flex:1;margin:0}
+.fac-row .pic{height:530px;border-radius:12px;overflow:hidden;border:2px solid var(--rule);background:#fff}
+.fac-row .pic img{width:100%;height:100%;display:block}
+.fac-row .pic.r img{object-fit:cover}.fac-row .pic.p img{object-fit:contain;padding:10px}
+.fac-row figcaption{font-size:22px;color:var(--a3);margin-top:12px}
+.fac-facts{display:flex;gap:16px;margin-top:22px;flex-wrap:wrap}
+.fac-facts span{font-size:25px;background:#fff;border:2px solid var(--rule);border-radius:30px;padding:8px 22px;color:var(--a1)}
+.fac-facts span.law{background:var(--b5);border-color:var(--b4);font-weight:700;color:var(--star)}
+.fac-facts span.law2{background:var(--c5);border-color:var(--c4);font-weight:700;color:var(--c1)}
+.ftbl{width:100%;border-collapse:collapse;margin-top:34px;font-size:27px}
+.ftbl th{text-align:left;color:var(--a3);font-weight:700;font-size:22px;padding:0 18px 12px;border-bottom:2px solid var(--rule2)}
+.ftbl td{padding:12px 18px;border-bottom:1px solid var(--rule);color:var(--a1)}
+.ftbl td.fg{font-weight:700;color:var(--star)}.ftbl td.fc{font-weight:700;color:var(--c1)}
+.ftbl td.n{text-align:right;font-variant-numeric:tabular-nums}
