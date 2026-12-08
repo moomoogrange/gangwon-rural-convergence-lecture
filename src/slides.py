@@ -139,7 +139,7 @@ add("2024년 인증", f'''<section class="paper">{head("2024년 5월 · 6차산�
     "2024년 5월에 농촌융복합산업 사업자 인증을 받았습니다. 솔직히 기대가 컸습니다. 나라가 인정한 6차산업 사업자이니 가공실도 짓고, 체험도 하고, 판매장도 열 수 있겠다고 생각했습니다. 그런데 막상 일을 하려고 하니, 가는 곳마다 같은 답이 돌아왔습니다. '그건 그 관련 법을 보셔야 합니다.' 제 경우에 무엇을 지을 수 있는지는 인증서가 아니라 이 땅에 적용되는 법이었습니다.")
 
 add("답은 각각의 법에", f'''<section class="paper">{head("영업에 필요한 답", "답은 인증서가 아니라<br>각각의 법에 있었습니다")}
- <div class="five">
+ <div class="five stepped">
   <div><div class="n">땅</div><h3>무엇을 지을 수 있나</h3><p>그 땅이 어떤 법 아래 있는지</p><div class="ex">초지법 · 농지법 · 산지관리법</div></div>
   <div><div class="n">건물</div><h3>어떻게 지어야 하나</h3><p>용도, 면적, 허가와 신고</p><div class="ex">건축법</div></div>
   <div><div class="n">영업</div><h3>무엇을 팔 수 있나</h3><p>영업의 종류와 신고</p><div class="ex">식품위생법 등</div></div>
@@ -150,7 +150,7 @@ add("답은 각각의 법에", f'''<section class="paper">{head("영업에 필�
 
 # ── 3. 초지법 ──
 add("내 땅은 무엇인가", f'''<section class="paper">{head("인증 다음에 먼저 볼 것", "내 땅은 농지인가, 산지인가,<br>초지인가")}
- <div class="cols3">
+ <div class="cols3 stepped">
   <div class="card grn">{icon(64)}<h3 style="margin-top:20px">농지 → 「농지법」</h3><p>가공장은 <b>농지전용</b>이 필요합니다. 농수산물 유통·가공 시설은 허가 대신 <b>신고</b>로 (제35조①1)</p></div>
   <div class="card blu">{icon(20)}<h3 style="margin-top:20px">산지 → 「산지관리법」</h3><p>가공장은 <b>산지전용</b>이 필요합니다. 농림수산물 창고·집하장·가공시설은 <b>신고</b>로 (제15조①3)</p></div>
   <div class="card">{icon(22)}<h3 style="margin-top:20px">초지 → 「초지법」</h3><p>시행규칙 제2조 부대시설이면 <b>전용 없이</b>. 그 밖의 가공·보관 시설은 초지전용 (제23조)</p></div>
@@ -181,7 +181,7 @@ add("유가공 체험시설", f'''<section class="paper"><div class="twocol"><di
     "그래서 저희 유가공실은 체험시설로 설계하고 있습니다. 솔직히 말씀드리면 허가는 아직 진행 중입니다. 근거 조문을 찾았다는 것이지, 다 끝났다는 이야기는 아닙니다. 방문하신 분들이 착유실 옆에서 우유가 요거트와 치즈와 버터가 되는 과정을 보고, 직접 해 볼 수 있게 합니다. 견학 복도와 견학 창, 체험실을 갖춥니다. 이름만 체험시설이 아니라, 법이 말하는 체험시설의 모습대로 짓는 것이 중요합니다. 담당 공무원이 보고 '이건 체험시설이 맞다'고 할 수 있어야 합니다.")
 
 add("퍼머컬처 설계", f'''<section class="paper"><div class="twocol perma"><div>{head("퍼머컬처 설계 · 무무목장이 하는 방법", "땅은 좌표 하나에서<br>읽기 시작합니다")}
- <ol class="psteps">
+ <ol class="psteps stepped">
  <li><b>좌표</b>목장 한가운데 좌표 하나로 국토지리정보원 오픈API의 지도·항공사진을 불러옵니다</li>
  <li><b>지형</b>측량 등고선으로 5 m 간격 높이 격자를 만들어 경사와 물이 모이는 곳을 셉니다</li>
  <li><b>설계</b>그 위에 구역 0~5, 물길, 연못·습지, 등고선 나무줄을 그립니다</li>
@@ -323,7 +323,7 @@ add("5장 · 사장님들께", divider("05", "사장님들께<br>드리는 말�
     "마지막으로 사장님들께 드리고 싶은 말씀입니다.")
 
 add("다섯 가지", f'''<section class="paper">{head("내일부터", "다섯 가지를 해 보십시오")}
- <div class="tt">
+ <div class="tt stepped">
   <div><span class="t">01</span><b>내 땅이 농지·산지·초지 중 무엇인지</b><span class="o">토지이용계획확인서, 지목과 실제 쓰임, 예전에 받은 허가</span></div>
   <div><span class="t">02</span><b>원문을 직접 읽기</b><span class="o">법·시행령·시행규칙·별표까지 국가법령정보센터에서</span></div>
   <div><span class="t">03</span><b>그 법 안에서 전용으로 풀기</b><span class="o">농지전용·산지전용·초지전용, 인증은 지원사업에 쓰기</span></div>

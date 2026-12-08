@@ -258,3 +258,9 @@ h2.light{color:var(--paper)}
 b.hl.fx-mark{background:linear-gradient(transparent 62%,rgba(143,203,119,.45) 62%) no-repeat 0 100%/100% 38%}
 @media print{.fx,.slide section,.fx-kb{animation:none!important}}
 @media(prefers-reduced-motion:reduce){.fx,.slide section,.fx-kb,.fx-mark{animation:none!important}}
+/* 한 장 안에서 클릭할 때마다 하나씩 (stepped) */
+.stepped>*{transition:opacity .55s cubic-bezier(.16,.84,.24,1),transform .55s cubic-bezier(.16,.84,.24,1),filter .55s}
+.stepped>*:not(.shown){opacity:0;transform:translateY(34px) scale(.95);filter:blur(4px)}
+.stepped>.shown.cur{box-shadow:0 0 0 3px var(--b3)}
+.stepcount{position:absolute;right:56px;top:76px;font-size:18px;color:var(--a3);letter-spacing:.1em;z-index:5}
+@media print{.stepped>*{opacity:1!important;transform:none!important;filter:none!important;box-shadow:none!important}.stepcount{display:none}}
