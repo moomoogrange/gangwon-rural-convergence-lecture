@@ -114,7 +114,7 @@ add("한우에서 저지 젖소로", split("grazing", "2025 · 축종 변경", "
   <li>풀을 잘 먹는 작은 젖소, 저지</li>
   <li>짠 우유를 목장에서 바로 가공해 직접 팝니다</li>
  </ul>''', rev=True),
-    "처음 이어받았을 때 목장에는 한우가 있었습니다. 한우는 송아지를 키워 내다 팔 때까지 오래 기다려야 하고, 값은 시장이 정합니다. 저는 매일 무언가를 만들어 직접 팔 수 있는 목장이 필요했습니다. 그래서 2025년에 젖소로, 그중에서도 풀을 잘 먹고 몸집이 작은 저지 젖소로 바꿨습니다. 1964년에 젖소 두 마리로 시작한 목장이, 2025년에 다시 젖소 두 마리로 시작했습니다. 지금은 젖 짜는 소와 송아지까지 16두쯤 됩니다. 축종을 바꾸는 일도 결국 서류였습니다. 가축사육업 허가를 바꾸고, 분뇨 배출시설 신고를 바꾸고, 이력제 신고까지 순서대로 해야 했습니다.")
+    "처음 이어받았을 때 목장에는 한우 90마리가 있었습니다. 한우는 송아지를 키워 내다 팔 때까지 오래 기다려야 하고, 값은 시장이 정합니다. 2023년 8월부터 해발 1,000미터에서 풀만 먹여 키운 한우를 정말 열심히 팔아 봤습니다. 기존 고객께 문자도 보내고, 백화점 바이어들도 찾아갔습니다. 한 번씩은 사 가셨는데 다시 사는 분이 없었습니다. 바이어들 말은 한결같았습니다. '고기가 너무 질겨서 팔 수가 없습니다.' 구이로 먹는 우리 시장에서 풀만 먹은 소의 단단한 고기는 자리를 찾지 못했습니다. 그동안에도 90마리는 하루도 빠짐없이 먹어야 했습니다. 사료비가 한 해 1억 5천만 원인데, 매출은 한 달에 1,000만 원을 겨우 넘었습니다. 매일 새벽 축사 문을 열며 이 길이 맞는지 물었습니다. 그러던 2024년 10월, 수의대 선배 한 분이 새끼를 밴 저지 젖소 두 마리를 보내 주셨습니다. 2025년 3월에 송아지가 태어났고, 송아지가 먹고 남은 우유를 조금씩 짜서 이웃과 나누다가, 그 우유를 사고 싶다는 분이 처음 생겼습니다. 그래서 2025년에 젖소로, 그중에서도 풀을 잘 먹고 몸집이 작은 저지 젖소로 바꿨습니다. 1964년에 젖소 두 마리로 시작한 목장이, 2025년에 다시 젖소 두 마리로 시작했습니다. 지금은 젖 짜는 소와 송아지까지 16두쯤 됩니다. 축종을 바꾸는 일도 결국 서류였습니다. 가축사육업 허가를 바꾸고, 분뇨 배출시설 신고를 바꾸고, 이력제 신고까지 순서대로 해야 했습니다.")
 
 add("지금 하는 일", split("products", "지금", "짜고, 가공하고,<br>직접 팝니다",
     '''<div class="facts">
@@ -194,6 +194,45 @@ add("유가공체험시설", f'''<section class="paper fac">{head("무무목장 
  <figure><div class="pic p"><img src="assets/plan/P-A01.jpg" alt=""></div><figcaption>평면도 (원유 검수 → 살균 · 충진 → 치즈 · 버터 → 숙성)</figcaption></figure></div>
  <div class="fac-facts"><span class="law2">시행규칙 제2조 2호 가목 · 유제품 가공 체험</span><span>황지동 287-71</span><span>11 × 36 m · 396㎡</span><span>공사 2단계</span><span>계획안 · 실측과 인허가 전</span></div></section>''',
     "그 옆이 유가공체험시설과 치즈숙성고입니다. 11미터에 36미터, 396제곱미터입니다. 원유 검수에서 살균, 충진, 치즈와 버터, 숙성까지 한 방향으로 흐르게 했습니다. 2층에는 견학 통로를 두어 방문하신 분이 위에서 과정을 내려다보게 합니다. 이 건물은 2호 가목, 유제품 가공을 체험할 수 있는 시설로 계획하고 있고, 그래서 고시 면적 1,000제곱미터 안에 들어갑니다.")
+
+add("유가공 설비 배치", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 유가공체험시설", "안에 들어갈 설비와 방 나눔")}
+ <div class="fac-row"><figure><div class="pic r"><img src="assets/dairy/pl_01_whole.jpg" alt=""></div><figcaption>설비 3D 모형. 오른쪽 위가 2층 견학 통로, 아래가 출하 도크</figcaption></figure>
+ <figure><div class="pic p"><img src="assets/dairy/PL-09.jpg" alt=""></div><figcaption>장비 배치 평면도 PL-09 (원유 검수 → 살균 · 유가공 → 포장 · 출하 / 치즈 · 버터 → 숙성실)</figcaption></figure></div>
+ <div class="fac-facts"><span class="law2">2호 가목 · 유제품 가공 체험</span><span>우유 · 할루미 · 크림과 버터 세 라인</span><span>500 L 배치 살균 63~65 ℃ 30분</span><span>설계 진행 중</span></div></section>''',
+    "건물 안을 보시겠습니다. 왼쪽이 설비를 넣은 3D 모형이고 오른쪽이 장비 배치 평면도입니다. 원유가 들어와서 검수하고, 살균하고, 병에 담고, 포장해서 나가는 길이 한 방향으로만 흐릅니다. 사람과 우유가 거꾸로 다니지 않게 하는 것이 위생 설계의 기본입니다. 라인은 세 개입니다. 우유, 할루미 치즈, 크림과 버터입니다. 살균은 500리터 통에서 63도에서 65도로 30분 동안 천천히 합니다. 아직 설계를 다듬고 있는 단계입니다.")
+
+add("견학 통로", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 유가공체험시설", "손님은 2층에서 유리창으로 봅니다")}
+ <div class="fac-row"><figure><div class="pic r"><img src="assets/dairy/pl_11_gallery.jpg" alt=""></div><figcaption>2층 견학 통로 3D. 고정 유리창 너머로 아래 작업장을 내려다봅니다</figcaption></figure>
+ <figure><div class="pic p"><img src="assets/dairy/PL-25.jpg" alt=""></div><figcaption>견학 통로 단면도 PL-25 (어른 · 아이 눈높이에서 작업대까지 보이게)</figcaption></figure></div>
+ <div class="fac-facts"><span class="law2">체험시설의 모습</span><span>위생 구역에 들어가지 않음</span><span>견학창 여섯 칸 · 통로 1.5 × 23 m</span><span>설계 진행 중</span></div></section>''',
+    "체험시설이라고 해서 손님이 위생 구역 안으로 들어오면 위생 관리가 안 됩니다. 그래서 손님은 2층 견학 통로로 다니고, 고정된 유리창 여섯 칸으로 아래 작업을 내려다봅니다. 원유 검수부터 살균, 병에 담기, 치즈와 버터 만들기까지 차례로 보입니다. 단면도에는 어른 눈높이와 아이 눈높이를 그려 넣고, 작업대까지 보이는지 확인했습니다. 법이 말하는 체험시설의 모습과 위생 기준을 같이 맞추는 자리입니다.")
+
+add("우유 라인과 치즈실", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 유가공체험시설", "우유 라인과 치즈 · 버터실")}
+ <div class="fac-row"><figure><div class="pic r"><img src="assets/dairy/pl_02_milk_line.jpg" alt=""></div><figcaption>우유 라인 3D. 살균 탱크 → 충진 → 캡 → 라벨 → 냉장</figcaption></figure>
+ <figure><div class="pic r"><img src="assets/dairy/pl_04_cheese_butter.jpg" alt=""></div><figcaption>치즈 · 버터 제조실 3D. 치즈 통, 압착기, 버터 교반기</figcaption></figure></div>
+ <div class="fac-facts"><span>우유 · 그릭요거트</span><span>할루미 치즈</span><span>발효버터 · 기버터</span><span>설계 진행 중</span></div></section>''',
+    "왼쪽은 우유 라인입니다. 살균한 우유를 병에 담고, 뚜껑을 닫고, 라벨을 붙여 냉장실로 보냅니다. 오른쪽은 치즈와 버터를 만드는 방입니다. 치즈 통에서 커드를 만들고 눌러서 할루미를 만들고, 크림은 교반기에 넣어 버터를 만듭니다.")
+
+add("직접 만드는 기계", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 유가공체험시설", "기계도 목장에서 설계합니다")}
+ <div class="mach">
+  <figure><div class="pic"><img src="assets/dairy/sep_section.jpg" alt=""></div><figcaption>크림 분리기 단면 3D</figcaption></figure>
+  <figure><div class="pic"><img src="assets/dairy/sep_cs01-02.jpg" alt=""></div><figcaption>크림 분리기 조립 도면</figcaption></figure>
+  <figure><div class="pic"><img src="assets/dairy/churn_cut.jpg" alt=""></div><figcaption>버터 교반기 단면 3D</figcaption></figure>
+  <figure><div class="pic"><img src="assets/dairy/vat_3d.jpg" alt=""></div><figcaption>요거트 · 치즈 자켓 통 3D</figcaption></figure></div>
+ <div class="fac-facts"><span>부품 제작 도면 · 3D 파일까지</span><span>가공 공장에 맡겨 제작 예정</span><span>설계 · 검토 중</span></div></section>''',
+    "작은 목장에 맞는 크기의 유가공 기계는 사기 어렵거나 너무 비쌉니다. 그래서 크림 분리기, 버터 교반기, 요거트와 치즈를 만드는 자켓 통은 목장에서 직접 설계하고 있습니다. 부품 하나하나의 제작 도면과 3D 파일까지 만들어서 가공 공장에 맡길 계획입니다. 아직 설계와 검토 중입니다.")
+
+add("지금 모습", f'''<section class="paper fac">{head("지금 목장 · 2026년 10월 사진", "지금은 이 설비로 짜고 만듭니다")}
+ <div class="now3">
+  <figure><div class="pic"><img src="assets/dairy/now_IMG_7312.jpg" alt=""></div><figcaption>착유 파이프라인의 우유 항아리와 밀크펌프</figcaption></figure>
+  <figure><div class="pic"><img src="assets/dairy/now_IMG_7308.jpg" alt=""></div><figcaption>펌프에서 냉각탱크로 가는 배관 (바꿀 자리)</figcaption></figure>
+  <figure><div class="pic"><img src="assets/dairy/now_IMG_7311.jpg" alt=""></div><figcaption>지금 쓰는 스테인리스 탱크</figcaption></figure></div>
+ <p class="fine" style="margin-top:18px">유가공체험시설은 아직 짓기 전입니다. 지금은 기존 착유장과 가공실에서 우유, 요거트, 치즈, 버터를 만듭니다.</p></section>''',
+    "앞에서 보신 것은 계획이고, 이것이 지금 모습입니다. 지난 10월에 찍은 사진입니다. 착유 파이프라인은 중고 설비를 옮겨 와서 설치했고, 펌프에서 냉각탱크로 가는 구간은 아직 임시로 이어 두었습니다. 유가공체험시설은 아직 짓기 전이고, 지금은 기존 착유장과 가공실에서 만들고 있습니다. 있는 것부터 쓰면서 조금씩 바꿔 가고 있습니다.")
+
+add("90초 애니메이션", f'''<section class="film"><video src="assets/dairy/ranch-film-90s.mp4" poster="assets/dairy/film-poster.jpg" controls playsinline preload="metadata"></video>
+ <div class="cap"><b>초지에서 식탁까지 · 90초</b><span>계획한 시설로 우유가 제품이 되는 길 (애니메이션)</span></div></section>''',
+    "마지막으로 90초짜리 애니메이션을 보시겠습니다. 초지에서 풀을 뜯은 소가 착유실에서 젖을 내고, 그 우유가 살균되어 병에 담기고, 치즈와 버터가 되어 식탁까지 가는 길입니다. 지금 보신 계획을 한 번에 이어서 보여 드리는 영상입니다.")
 
 add("창고동", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 초지법 시행규칙 제2조", "창고동")}
  <div class="fac-row"><figure><div class="pic r"><img src="assets/plan/prod_r3_c.jpg" alt=""></div><figcaption>3D 모형. 돌 외벽에 차량문 세 칸</figcaption></figure>
