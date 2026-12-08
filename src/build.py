@@ -58,3 +58,25 @@ doc = f"""<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
 {JS}</script></body></html>"""
 open(OUT, "w").write(doc)
 print(OUT, f"{len(S)} slides, {len(doc) / 1e3:.0f}KB")
+
+# 강의 원고 페이지 (script.html): 화면마다 할 말을 한 장에 읽기 좋게
+items = "".join(
+    f'<section><h2><a href="./#{k}">{k}</a> {e(s["toc"])}</h2><p>{e(s["note"])}</p></section>'
+    for k, s in enumerate(S, 1))
+sdoc = f"""<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>강의 원고 · {e(C.TITLE)}</title>
+<style>
+@font-face{{font-family:P;src:url(fonts/pretendard-regular.woff2)}}@font-face{{font-family:P;font-weight:700;src:url(fonts/pretendard-bold.woff2)}}
+body{{margin:0;background:#F7F2E6;color:#24392D;font-family:P,sans-serif;word-break:keep-all}}
+main{{max-width:760px;margin:0 auto;padding:40px 22px 80px}}
+h1{{font-size:28px;line-height:1.35;margin:0 0 8px;color:#2C6349}}
+.meta{{font-size:16px;color:#4D6B5A;line-height:1.7;margin-bottom:28px}} .meta a{{color:#2C6349}}
+section{{border-top:1px solid #D8E3CF;padding:18px 0}}
+h2{{font-size:19px;margin:0 0 8px;color:#2C6349}} h2 a{{display:inline-block;min-width:30px;color:#fff;background:#43825E;border-radius:14px;text-align:center;font-size:14px;padding:3px 6px;margin-right:6px;text-decoration:none}}
+p{{font-size:18px;line-height:1.8;margin:0}}
+</style></head><body><main>
+<h1>{e(C.TITLE)}<br><small style="font-size:18px;color:#4D6B5A">강의 원고</small></h1>
+<div class="meta">2026. 12. 21.(월) 10:30~11:30, 태백 무무목장<br>현장 견학 10분, 강의 30분, 묻고 답하기 20분, 12:00 식사<br><a href="./">발표 화면 열기</a> (번호를 누르면 그 화면으로 갑니다)</div>
+{items}</main></body></html>"""
+open(os.path.join(ROOT, "script.html"), "w").write(sdoc)
+print("script.html", len(S))
