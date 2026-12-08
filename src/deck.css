@@ -264,3 +264,5 @@ b.hl.fx-mark{background:linear-gradient(transparent 62%,rgba(143,203,119,.45) 62
 .stepped>.shown.cur{box-shadow:0 0 0 3px var(--b3)}
 .stepcount{position:absolute;right:56px;top:76px;font-size:18px;color:var(--a3);letter-spacing:.1em;z-index:5}
 @media print{.stepped>*{opacity:1!important;transform:none!important;filter:none!important;box-shadow:none!important}.stepcount{display:none}}
+.stepped>i:not(.shown){opacity:0;transform:none;filter:none}
+.stepped>i:has(+.shown){opacity:1}

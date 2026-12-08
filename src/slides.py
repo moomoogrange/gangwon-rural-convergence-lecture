@@ -83,7 +83,7 @@ add("여는 질문", f'''<section class="ink center"><div class="ask-hand">✋</
     "먼저 하나 여쭤 보겠습니다. 6차산업 인증서를 받고 나서 장사가 확실히 달라졌다 하시는 분, 손 한번 들어 주시겠습니까. … 고맙습니다. 그럼 지금 사업에서 가장 막혀 있는 일이 무엇인지 하나만 떠올려 주십시오. 건물을 못 짓는 일일 수도 있고, 영업 신고가 안 되는 일일 수도 있고, 땅 문제일 수도 있습니다. 그 일을 마음에 두고 들어 주시면, 마지막에 그 일을 어디서부터 풀지 같이 생각해 볼 수 있을 것 같습니다.")
 
 add("오늘 순서", f'''<section class="paper">{head("오늘 이야기", "네 가지를 말씀드리겠습니다")}
- <div class="cols3" style="gap:26px">
+ <div class="cols3 stepped" style="gap:26px">
   <div class="card">{icon(22)}<div class="num">01</div><h3>이것저것<br>해 봤습니다</h3><p>한우에서 저지 젖소로, 말·양·토끼까지</p></div>
   <div class="card">{icon(6)}<div class="num">02</div><h3>인증서를<br>받았습니다</h3><p>그런데 가공장 신고나 인허가는 다른 법이 정하고 있었습니다</p></div>
   <div class="card">{icon(73)}<div class="num">03</div><h3>내 땅의 법을<br>찾았습니다</h3><p>우리 목장에게는 초지법, 그리고 초지협회</p></div>
@@ -106,7 +106,7 @@ add("1장 · 이것저것 해 봤습니다", divider("01", "이것저것<br>해 
     "첫 번째 이야기입니다.")
 
 add("말도, 양도, 토끼도", f'''<section class="paper">{head("2023 ~ 2025 · 키워 본 가축", "말도, 양도, 토끼도 키워 봤습니다")}
- <div class="ani6"><figure><div class="pic" style="background-image:url(assets/animals/horse_barn.jpg);background-position:center"></div><figcaption>말</figcaption></figure><figure><div class="pic" style="background-image:url(assets/animals/sheep.jpg);background-position:40% center"></div><figcaption>면양</figcaption></figure><figure><div class="pic" style="background-image:url(assets/animals/turkey.jpg);background-position:center 58%"></div><figcaption>칠면조</figcaption></figure><figure><div class="pic" style="background-image:url(assets/animals/chicken.jpg);background-position:center 40%"></div><figcaption>닭</figcaption></figure><figure><div class="pic" style="background-image:url(assets/animals/rabbit.jpg);background-position:center"></div><figcaption>토끼</figcaption></figure><figure><div class="pic" style="background-image:url(assets/animals/horse_field.jpg);background-position:center 52%"></div><figcaption>초지 위의 말</figcaption></figure></div></section>''',
+ <div class="ani6 stepped"><figure><div class="pic" style="background-image:url(assets/animals/horse_barn.jpg);background-position:center"></div><figcaption>말</figcaption></figure><figure><div class="pic" style="background-image:url(assets/animals/sheep.jpg);background-position:40% center"></div><figcaption>면양</figcaption></figure><figure><div class="pic" style="background-image:url(assets/animals/turkey.jpg);background-position:center 58%"></div><figcaption>칠면조</figcaption></figure><figure><div class="pic" style="background-image:url(assets/animals/chicken.jpg);background-position:center 40%"></div><figcaption>닭</figcaption></figure><figure><div class="pic" style="background-image:url(assets/animals/rabbit.jpg);background-position:center"></div><figcaption>토끼</figcaption></figure><figure><div class="pic" style="background-image:url(assets/animals/horse_field.jpg);background-position:center 52%"></div><figcaption>초지 위의 말</figcaption></figure></div></section>''',
     "2023년부터 2025년까지 한우와 함께 말, 면양, 칠면조, 닭, 토끼를 키워 보며 융복합산업에 맞는 가축을 찾으려고 다양한 시도를 해 보았습니다. 체험 손님이 좋아할 것 같았고, 초지를 다르게 써 볼 수 있을 것 같았습니다. 해 보니 가축마다 필요한 울타리, 먹이, 손길, 그리고 따라오는 허가와 신고가 다 달랐습니다. 무엇이 이 땅과 지금의 우리에게 맞는지는 해 보고 나서야 알았습니다. 그 시도들이 헛것은 아니었습니다. 다 해 보고 나서 2025년에 저지 젖소와 유가공에 힘을 모으기로 정할 수 있었습니다.")
 
 add("한우에서 저지 젖소로", split("grazing", "2025 · 축종 변경", "한우에서<br>저지 젖소로 바꿨습니다",
@@ -166,7 +166,7 @@ add("우리 땅은 초지", shot("summer", "우리 땅은 산이 아니라 초�
     "지적도에 저희 땅의 지목은 임야로 되어 있습니다. 그래서 처음에는 다들 산으로 봤습니다. 산이면 산지관리법이고, 산에 목장 시설을 짓기는 아주 어렵습니다. 그런데 이 땅은 1970년 무렵 초지조성허가를 받아 조성된 초지이고, 지금도 법인 이름으로 초지조성허가증이 있습니다. 초지는 초지법으로 다루는 땅입니다. 이걸 붙잡고 나서 이야기가 달라졌습니다.")
 
 add("초지법이 정한 시설", f'''<section class="paper">{head("「초지법 시행규칙」 제2조 · 부대시설", "초지 위에 둘 수 있는 시설이<br>법에 적혀 있습니다")}
- <div class="cols3">
+ <div class="cols3 stepped">
   <div class="card grn">{icon(22)}<h3 style="margin-top:20px">가축 사육 (1호)</h3><p>사무실, 관리인의 집, 착유실, 창고, 건초사, 급수시설, 가축분뇨 처리시설 등</p></div>
   <div class="card blu">{icon(73)}<h3 style="margin-top:20px">축산체험 (2호 가목)</h3><p>가축 먹이주기, 젖 짜기, <b>유제품·육류·알류 가공을 체험할 수 있는 시설</b></p></div>
   <div class="card">{icon(91)}<h3 style="margin-top:20px">경관·휴게 (2호 나·다목)</h3><p>조망 시설, 산책로, 화장실, <b>축산물 판매시설</b>, 간이매점</p></div>
@@ -181,7 +181,7 @@ add("유가공 체험시설", f'''<section class="paper"><div class="twocol"><di
     "그래서 저희 유가공실은 체험시설로 설계하고 있습니다. 솔직히 말씀드리면 허가는 아직 진행 중입니다. 근거 조문을 찾았다는 것이지, 다 끝났다는 이야기는 아닙니다. 방문하신 분들이 착유실 옆에서 우유가 요거트와 치즈와 버터가 되는 과정을 보고, 직접 해 볼 수 있게 합니다. 견학 복도와 견학 창, 체험실을 갖춥니다. 이름만 체험시설이 아니라, 법이 말하는 체험시설의 모습대로 짓는 것이 중요합니다. 담당 공무원이 보고 '이건 체험시설이 맞다'고 할 수 있어야 합니다.")
 
 add("퍼머컬처 설계", f'''<section class="paper"><div class="twocol perma"><div>{head("퍼머컬처 설계 · 무무목장이 하는 방법", "땅은 좌표 하나에서<br>읽기 시작합니다")}
- <ol class="psteps stepped">
+ <ol class="psteps">
  <li><b>좌표</b>목장 한가운데 좌표 하나로 국토지리정보원 오픈API의 지도·항공사진을 불러옵니다</li>
  <li><b>지형</b>측량 등고선으로 5 m 간격 높이 격자를 만들어 경사와 물이 모이는 곳을 셉니다</li>
  <li><b>설계</b>그 위에 구역 0~5, 물길, 연못·습지, 등고선 나무줄을 그립니다</li>
@@ -228,7 +228,7 @@ add("우유 라인과 치즈실", f'''<section class="paper fac">{head("무무�
     "왼쪽은 우유 라인입니다. 살균한 우유를 병에 담고, 뚜껑을 닫고, 라벨을 붙여 냉장실로 보냅니다. 오른쪽은 치즈와 버터를 만드는 방입니다. 치즈 통에서 커드를 만들고 눌러서 할루미를 만들고, 크림은 교반기에 넣어 버터를 만듭니다.")
 
 add("직접 만드는 기계", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 유가공체험시설", "기계도 목장에서 설계합니다")}
- <div class="mach">
+ <div class="mach stepped">
   <figure><div class="pic"><img src="assets/dairy/sep_section.jpg" alt=""></div><figcaption>크림 분리기 단면 3D</figcaption></figure>
   <figure><div class="pic"><img src="assets/dairy/sep_cs01-02.jpg" alt=""></div><figcaption>크림 분리기 조립 도면</figcaption></figure>
   <figure><div class="pic"><img src="assets/dairy/churn_cut.jpg" alt=""></div><figcaption>버터 교반기 단면 3D</figcaption></figure>
@@ -237,7 +237,7 @@ add("직접 만드는 기계", f'''<section class="paper fac">{head("무무목�
     "작은 목장에 맞는 크기의 유가공 기계는 사기 어렵거나 너무 비쌉니다. 그래서 크림 분리기, 버터 교반기, 요거트와 치즈를 만드는 자켓 통은 목장에서 직접 설계하고 있습니다. 부품 하나하나의 제작 도면과 3D 파일까지 만들어서 가공 공장에 맡길 계획입니다. 아직 설계와 검토 중입니다.")
 
 add("지금 모습", f'''<section class="paper fac">{head("지금 목장 · 2026년 10월 사진", "지금은 이 설비로 짜고 만듭니다")}
- <div class="now3">
+ <div class="now3 stepped">
   <figure><div class="pic"><img src="assets/dairy/now_IMG_7312.jpg" alt=""></div><figcaption>착유 파이프라인의 우유 항아리와 밀크펌프</figcaption></figure>
   <figure><div class="pic"><img src="assets/dairy/now_IMG_7308.jpg" alt=""></div><figcaption>펌프에서 냉각탱크로 가는 배관 (바꿀 자리)</figcaption></figure>
   <figure><div class="pic"><img src="assets/dairy/now_IMG_7311.jpg" alt=""></div><figcaption>지금 쓰는 스테인리스 탱크</figcaption></figure></div>
@@ -333,7 +333,7 @@ add("다섯 가지", f'''<section class="paper">{head("내일부터", "다섯 �
     "다섯 가지를 말씀드리겠습니다. 첫째, 내 땅이 농지인지 산지인지 초지인지부터 보십시오. 토지이용계획확인서를 떼어 보고, 지목과 실제 쓰임이 같은지, 예전에 받은 허가가 있는지 보십시오. 둘째, 원문을 직접 읽으십시오. 법만이 아니라 시행령, 시행규칙, 별표까지 보셔야 합니다. 정말 중요한 내용이 시행규칙 별표에 있는 경우가 많습니다. 셋째, 그 법 안에서 전용으로 푸십시오. 농지면 농지전용, 산지면 산지전용입니다. 인증은 지원사업을 신청할 때 쓰시면 됩니다. 넷째, 같은 땅끼리 모이십시오. 다섯째, 기록을 남기십시오. 공문, 회신, 민원 번호, 통화한 날과 담당자 이름까지 적어 두시면 나중에 그게 힘이 됩니다.")
 
 add("덧붙여 · AI와 법 읽기", f'''<section class="paper">{head("덧붙여 · 법령 원문 읽기가 어려우시면", "저는 AI 에이전트 팀과<br>함께 읽습니다")}
- <div class="chain">
+ <div class="chain stepped">
   <div class="who">{face("baruch")}<b>바룩</b><em>작성</em><span>관청에 낼 신청서·신고서 초안을 씁니다</span></div><i>→</i>
   <div class="who">{face("shaphan")}<b>사반</b><em>대조</em><span>법령 원문, 받은 서류와 한 글자씩 맞춰 봅니다</span></div><i>→</i>
   <div class="who">{face("nathan")}<b>나단</b><em>반대편</em><span>접수 공무원 자리에서 읽고 반려될 곳을 찾습니다</span></div><i>→</i>

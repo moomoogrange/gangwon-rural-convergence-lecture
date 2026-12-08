@@ -39,7 +39,7 @@ function play(x){prep(x);x.classList.remove('play');void x.offsetWidth;x.classLi
 
 /* 한 장 안 단계 */
 let k=0;
-const parts=x=>x?[...x.querySelectorAll('.stepped>*')]:[];
+const parts=x=>x?[...x.querySelectorAll('.stepped>*:not(i)')]:[];
 function paint(){const ps=parts(sl[i]);ps.forEach((e,j)=>{e.classList.toggle('shown',j<k);e.classList.toggle('cur',j===k-1&&k<ps.length)});
   let c=sl[i].querySelector('.stepcount');if(ps.length){if(!c){c=document.createElement('div');c.className='stepcount';sl[i].appendChild(c)}c.textContent=k+' / '+ps.length}}
 function next(){const n=parts(sl[i]).length;if(k<n){k++;paint()}else{go(i+1);k=0;paint()}}
