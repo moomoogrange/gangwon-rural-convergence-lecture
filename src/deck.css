@@ -222,3 +222,8 @@ h2.light{color:var(--paper)}
 .ani6 figcaption{font-size:24px;margin-top:8px;color:#3d4a40}
 .aha{margin-top:34px;padding:24px 28px;border-left:6px solid #d9a441;background:rgba(217,164,65,.12);border-radius:8px;font-size:27px;line-height:1.55;color:#2c3a30}
 .aha b{display:block;font-size:22px;letter-spacing:.08em;color:#a8741a;margin-bottom:8px}
+.twocol.perma>div:first-child{flex:0 0 640px}
+.psteps{list-style:none;padding:0;margin:30px 0 0;counter-reset:ps}
+.psteps li{counter-increment:ps;position:relative;padding:0 0 22px 64px;font-size:26px;line-height:1.5;color:#2c3a30}
+.psteps li::before{content:counter(ps);position:absolute;left:0;top:2px;width:44px;height:44px;border-radius:50%;background:#2d6a4f;color:#fff;font-size:22px;display:flex;align-items:center;justify-content:center}
+.psteps b{display:block;font-size:22px;letter-spacing:.06em;color:#3f8a3a;margin-bottom:2px}
