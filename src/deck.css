@@ -321,3 +321,4 @@ table.cmp{width:100%;border-collapse:collapse;margin-top:24px;font-size:23px;lin
 .gwc{background:var(--a1);justify-content:center}
 .gwc b{font-size:40px;color:var(--paper);line-height:1.1}
 .gwc span{font-size:19px;color:var(--b3);font-weight:700}
+.mach .pic video{width:100%;height:100%;object-fit:cover;display:block}

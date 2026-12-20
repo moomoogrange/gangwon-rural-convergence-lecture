@@ -46,7 +46,7 @@ function next(){const n=parts(sl[i]).length;if(k<n){k++;paint()}else{go(i+1);k=0
 function prev(){if(k>0){k--;paint()}else if(i>0){go(i-1);k=parts(sl[i]).length;paint()}}
 function go(n){
   i=Math.max(0,Math.min(sl.length-1,n));
-  sl.forEach((x,k)=>{x.classList.toggle('on',k===i);if(k===i)play(x);else x.classList.remove('play');const v=x.querySelector('video');if(v){if(k===i){v.currentTime=0;v.play().catch(()=>{})}else v.pause()}});
+  sl.forEach((x,k)=>{x.classList.toggle('on',k===i);if(k===i)play(x);else x.classList.remove('play');x.querySelectorAll('video').forEach(v=>{if(k===i){v.currentTime=0;v.play().catch(()=>{})}else v.pause()})});
   nt.innerHTML='<b>'+(i+1)+' / '+sl.length+'</b>　'+NOTES[i];
   toc.querySelectorAll('a').forEach((a,k)=>a.classList.toggle('cur',k===i));
   history.replaceState(null,'','#'+(i+1));
