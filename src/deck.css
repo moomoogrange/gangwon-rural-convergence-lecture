@@ -295,9 +295,9 @@ table.cmp{width:100%;border-collapse:collapse;margin-top:24px;font-size:23px;lin
 .cmp tbody th{width:240px;font-weight:700;color:var(--a1);white-space:nowrap}
 .cmp small{display:block;font-size:18px;color:var(--dim);margin-top:3px}
 .cmp b{color:var(--star)}
-.cmp tr.g th,.cmp tr.g td{background:var(--b5)}
-.cmp tr.g.sub td{font-size:20px;color:var(--dim);padding-top:4px}
-.cmp tr.b th{color:var(--c1)}
+.cmp tr.cg th,.cmp tr.cg td{background:var(--b5)}
+.cmp tr.cg.sub td{font-size:20px;color:var(--dim);padding-top:4px}
+.cmp tr.cb th{color:var(--c1)}
 .cmp-wrap .fine{font-size:20px;margin-top:18px;color:var(--dim)}
 /* 배경 동영상 (친환경축산 발표와 같은 방식) */
 .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;z-index:0}
@@ -307,3 +307,4 @@ table.cmp{width:100%;border-collapse:collapse;margin-top:24px;font-size:23px;lin
 .shot>.cap{z-index:2}
 /* 움직임 없이 바로 보이는 장 (18장) */
 .slide.play section.still,.play .still .fx{animation:none!important}
+.cmp thead th small{color:var(--paper)}
