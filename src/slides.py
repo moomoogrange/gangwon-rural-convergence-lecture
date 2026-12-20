@@ -15,6 +15,7 @@ SKY_GRID = [3, 6, 4, 25, 21, 8, 40, 6, 3, 21, 25, 4]
 LAND_GRID = [20, 64, 63, 110, 109, 57, 20, 63, 64, 57, 110, 109]
 
 PH = "assets/photo/"
+V = "assets/video/"
 FC = "assets/faces/"
 
 
@@ -49,13 +50,20 @@ def divider(n, title, sub, tiles, fam):
  <div class="dv-text"><div class="big-num">{n}</div><h2>{title}</h2><p>{sub}</p></div></section>'''
 
 
-def shot(img, title, sub, right=False):
-    return f'''<section class="shot"><img src="{PH}{img}.jpg" alt="">
+def bgv(vid, img):
+    return f'<video class="bgv" src="{V}{vid}.mp4" poster="{PH}{img}.jpg" muted playsinline loop preload="auto"></video>'
+
+
+def shot(img, title, sub, right=False, vid=None):
+    media = bgv(vid, img) if vid else f'<img src="{PH}{img}.jpg" alt="">'
+    return f'''<section class="shot">{media}
  <div class="cap{' right' if right else ''}"><b>{title}</b><span>{sub}</span></div></section>'''
 
 
-def split(img, kicker, title, body, rev=False):
-    return f'''<section class="split{' rev' if rev else ''}"><div class="sp-photo" style="background-image:url({PH}{img}.jpg)"></div>
+def split(img, kicker, title, body, rev=False, vid=None):
+    if "@" in img:
+        img, vid = img.split("@")
+    return f'''<section class="split{' rev' if rev else ''}"><div class="sp-photo" style="background-image:url({PH}{img}.jpg)">{bgv(vid, img) if vid else ''}</div>
  <div class="sp-text">{head(kicker, title)}{body}{frieze(LAND_RUN)}</div></section>'''
 
 
@@ -68,7 +76,7 @@ def add(toc, html, note):
 
 # ═════════════ 여는 부분 ═════════════
 
-add("표지", f'''<section class="cover" style="background-image:linear-gradient(180deg,rgba(20,44,32,0) 25%,rgba(20,44,32,.92) 80%),url({PH}summer.jpg)">
+add("표지", f'''<section class="cover" style="background-image:linear-gradient(180deg,rgba(20,44,32,0) 25%,rgba(20,44,32,.92) 80%),url({PH}summer.jpg)">{bgv("maebong-pasture-drone", "summer")}<div class="bgshade" style="background:linear-gradient(180deg,rgba(20,44,32,0) 25%,rgba(20,44,32,.92) 80%)"></div>
  <img class="cv-logo" src="{PH}kga.png" alt="">
  <div class="cover-text"><div class="kicker light">강원청년융복합협의체 연말총회 · 무무목장 사례 견학 특강</div>
  <h1><small>사장님 땅은</small><br><b class="hl" style="color:var(--b3)">농지입니까, 산지입니까?</b></h1>
@@ -91,7 +99,7 @@ add("오늘 순서", f'''<section class="paper">{head("오늘 이야기", "네 �
  </div>{frieze(FARM_RUN)}</section>''',
     "순서는 이렇습니다. 첫째, 우리 목장이 2023년부터 이것저것 해 본 이야기. 둘째, 6차산업 인증을 받고 나서 부딪힌 일. 셋째, 인증 다음에 찾은 내 땅의 법, 저희에게는 초지법과, 그 법을 현실에서 작동하게 하려고 만든 초지협회. 넷째, 사장님들께서 내일부터 해 보실 수 있는 일입니다.")
 
-add("발표자와 목장", split("jersey", "발표자", "저지 젖소를 키우고<br>우유와 치즈를 만듭니다",
+add("발표자와 목장", split("jersey@milking", "발표자", "저지 젖소를 키우고<br>우유와 치즈를 만듭니다",
     '''<div class="facts">
   <div><b>1,000<small>m</small></b><span>태백 매봉산 초지, 해발 약 1,000m</span></div>
   <div><b>1964</b><span>예수원 목장이 젖소 두 마리로 시작한 해</span></div>
@@ -109,7 +117,7 @@ add("말도, 양도, 토끼도", f'''<section class="paper">{head("2023 ~ 2025 �
  <div class="ani6 stepped"><figure><div class="pic" style="background-image:url(assets/animals/horse_barn.jpg);background-position:center"></div><figcaption>말</figcaption></figure><figure><div class="pic" style="background-image:url(assets/animals/sheep.jpg);background-position:40% center"></div><figcaption>면양</figcaption></figure><figure><div class="pic" style="background-image:url(assets/animals/turkey.jpg);background-position:center 58%"></div><figcaption>칠면조</figcaption></figure><figure><div class="pic" style="background-image:url(assets/animals/chicken.jpg);background-position:center 40%"></div><figcaption>닭</figcaption></figure><figure><div class="pic" style="background-image:url(assets/animals/rabbit.jpg);background-position:center"></div><figcaption>토끼</figcaption></figure><figure><div class="pic" style="background-image:url(assets/animals/horse_field.jpg);background-position:center 52%"></div><figcaption>초지 위의 말</figcaption></figure></div></section>''',
     "2023년부터 2025년까지 한우와 함께 말, 면양, 칠면조, 닭, 토끼를 키워 보며 융복합산업에 맞는 가축을 찾으려고 다양한 시도를 해 보았습니다. 체험 손님이 좋아할 것 같았고, 초지를 다르게 써 볼 수 있을 것 같았습니다. 해 보니 가축마다 필요한 울타리, 먹이, 손길, 그리고 따라오는 허가와 신고가 다 달랐습니다. 무엇이 이 땅과 지금의 우리에게 맞는지는 해 보고 나서야 알았습니다. 그 시도들이 헛것은 아니었습니다. 다 해 보고 나서 2025년에 저지 젖소와 유가공에 힘을 모으기로 정할 수 있었습니다.")
 
-add("한우에서 저지 젖소로", split("grazing", "2025 · 축종 변경", "한우에서<br>저지 젖소로 바꿨습니다",
+add("한우에서 저지 젖소로", split("grazing@jersey-grazing", "2025 · 축종 변경", "한우에서<br>저지 젖소로 바꿨습니다",
     '''<ul style="margin-top:30px">
   <li>키워서 팔 때까지 기다리는 소가 아니라, 매일 젖을 짜는 소</li>
   <li>풀을 잘 먹는 작은 젖소, 저지</li>
@@ -118,7 +126,7 @@ add("한우에서 저지 젖소로", split("grazing", "2025 · 축종 변경", "
  <div class="aha"><b>아하 모멘트 · 토스 이승건 대표, PO SESSION (2022)</b>왜 어떤 손님은 남고, 어떤 손님은 떠날까? 남는 손님에게는 제품의 핵심 가치를 경험한 순간이 있습니다. 토스 초기에는 "4일 안에 두 번 송금한 사람"은 거의 다 남았고, 회사 모두가 그 한 가지만 보고 일했습니다.<i>무무목장의 아하 모멘트는 저지 우유를 처음 마신 순간이었습니다. 3년을 기다려야 매출이 나는 한우가 아니라, 매일 돈을 벌어 주는 캐시카우. A2 저지 목초우유.</i></div>''', rev=True),
     "처음 이어받았을 때 목장에는 한우 90마리가 있었습니다. 한우는 송아지를 키워 내다 팔 때까지 오래 기다려야 하고, 값은 시장이 정합니다. 2023년 8월부터 해발 1,000미터에서 풀만 먹여 키운 한우를 정말 열심히 팔아 봤습니다. 기존 고객께 문자도 보내고, 백화점 바이어들도 찾아갔습니다. 갤러리아백화점, 신세계백화점, 한화솔루션 프리미엄라이프스타일팀에서 한 번씩은 사 가셨는데 다시 사는 분이 없었습니다. 바이어들 말은 한결같았습니다. '고기가 너무 질겨서 팔 수가 없습니다.' 구이로 먹는 우리 시장에서 풀만 먹은 소의 단단한 고기는 자리를 찾지 못했습니다. 그동안에도 90마리는 하루도 빠짐없이 먹어야 했습니다. 사료비가 한 해 1억 5천만 원인데, 매출은 한 달에 1,000만 원을 겨우 넘었습니다. 매일 새벽 축사 문을 열며 이 길이 맞는지 물었습니다. 그러던 2024년 10월, 수의대 선배 한 분이 새끼를 밴 A2 저지 젖소 두 마리를 선물로 보내 주셨습니다. 2025년 3월에 송아지가 태어났고, 송아지가 먹고 남은 우유를 조금씩 짜서 이웃과 나누다가, 그 우유를 사고 싶다는 분이 처음 생겼습니다. 토스 이승건 대표가 PO 강의에서 이렇게 묻습니다. 왜 어떤 손님은 남고, 어떤 손님은 떠날까. 남는 손님에게는 공통된 순간이 있는데, 그걸 아하 모멘트라고 합니다. 제품의 핵심 가치를 경험하는 순간입니다. 토스 초기에는 처음 쓰고 4일 안에 두 번 송금한 사람은 거의 다 남았다고 합니다. 그래서 회사 모두가 그 한 가지만 보고 일했다고 합니다. 13살 중학생도 알아들을 만큼 단순한 한 문장이어야 한다고 했습니다. 제게 아하 모멘트는 그때 왔습니다. 풀 먹인 한우는 1킬로그램에 30만 원이라 엄두를 못 내시던 이웃 교회 목사님이 우유를 처음 마셔 보시고, 이걸 팔아 보면 어떻겠냐고 하셨습니다. 목사님 지인들과 한우를 사 주시던 고객들께 시험 삼아 판매해 봤습니다. 똑같은 초지에서 똑같은 풀을 먹였는데, 한우는 질기다며 다시 사는 분이 없었고, 저지 우유는 마신 분들이 다시 사고, 지인에게 선물하기 시작했습니다. 손님이 먼저 홍보해 주셨습니다. 3년을 기다려야 매출이 나는 한우가 아니라, 매일 돈을 벌어 주는 캐시카우가 바로 A2 저지 목초우유였습니다. 그래서 한우 90마리를 모두 팔았습니다. 그래서 2025년에 젖소로, 그중에서도 풀을 잘 먹고 몸집이 작은 저지 젖소로 바꿨습니다. 1964년에 젖소 두 마리로 시작한 목장이, 2025년에 다시 젖소 두 마리로 시작했습니다. 지금은 젖 짜는 소와 송아지까지 17마리가 저희 목장에 함께 살고 있습니다. 축종을 바꾸는 일도 결국 서류였습니다. 가축사육업 허가를 바꾸고, 분뇨 배출시설 신고를 바꾸고, 이력제 신고까지 순서대로 해야 했습니다.")
 
-add("지금 하는 일", split("products", "지금", "짜고, 가공하고,<br>직접 팝니다",
+add("지금 하는 일", split("products@milk-jar", "지금", "짜고, 가공하고,<br>직접 팝니다",
     '''<div class="facts">
   <div><b>17<small>마리</small></b><span>저지 젖소 (2026년 12월, 송아지 포함)</span></div>
   <div><b>70~80<small>L</small></b><span>하루 우유. 납유만으로는 목장을 꾸릴 수 없는 양</span></div>
@@ -162,7 +170,7 @@ add("내 땅은 무엇인가", f'''<section class="paper">{head("인증 다음�
 add("3장 · 내 땅의 법을 찾았습니다", divider("03", "내 땅의 법을<br>찾았습니다", "우리 땅은 초지였습니다", MAKE_GRID, "make"),
     "세 번째 이야기입니다.")
 
-add("우리 땅은 초지", shot("summer", "우리 땅은 산이 아니라 초지입니다", "초지조성허가를 받아 50년 넘게 초지로 쓰인 땅 · 초지 위의 일은 초지법이 기준입니다"),
+add("우리 땅은 초지", shot("summer", "우리 땅은 산이 아니라 초지입니다", "초지조성허가를 받아 50년 넘게 초지로 쓰인 땅 · 초지 위의 일은 초지법이 기준입니다", vid="forest-pasture-drone"),
     "지적도에 저희 땅의 지목은 임야로 되어 있습니다. 그래서 처음에는 다들 산으로 봤습니다. 산이면 산지관리법이고, 산에 목장 시설을 짓기는 아주 어렵습니다. 그런데 이 땅은 1970년 무렵 초지조성허가를 받아 조성된 초지이고, 지금도 법인 이름으로 초지조성허가증이 있습니다. 초지는 초지법으로 다루는 땅입니다. 이걸 붙잡고 나서 이야기가 달라졌습니다.")
 
 add("초지법이 정한 시설", f'''<section class="paper">{head("「초지법 시행규칙」 제2조 · 부대시설", "초지 위에 둘 수 있는 시설이<br>법에 적혀 있습니다")}
@@ -368,7 +376,7 @@ add("맺음말", f'''<section class="ink center">
  {frieze(LAND_RUN)}</section>''',
     "정리하겠습니다. 6차산업 인증은 지원사업을 신청할 때 쓰시면 됩니다. 그런데 무엇을 지을 수 있고 무엇을 팔 수 있는지는 내 땅에 걸린 법이 정합니다. 처음에 떠올리신 가장 막힌 일이 어떤 땅, 어떤 법 아래 있는지부터 찾아보십시오. 혼자 어려우시면 같은 처지의 사장님들과 함께 하십시오. 저희도 그렇게 초지협회를 만들었습니다.")
 
-add("묻고 답하기", f'''<section class="cover" style="background-image:linear-gradient(180deg,rgba(20,44,32,.15) 20%,rgba(20,44,32,.92) 75%),url({PH}autumn.jpg)">
+add("묻고 답하기", f'''<section class="cover" style="background-image:linear-gradient(180deg,rgba(20,44,32,.15) 20%,rgba(20,44,32,.92) 75%),url({PH}autumn.jpg)">{bgv("maebong-pasture-drone", "autumn")}<div class="bgshade" style="background:linear-gradient(180deg,rgba(20,44,32,.15) 20%,rgba(20,44,32,.92) 75%)"></div>
  <div class="cover-text"><h1>고맙습니다</h1><p class="sub">묻고 답하기 20분 · 12:00 식사</p>
  <p class="by"><b>{SPEAKER}</b><span>moomooranch.net · choji.org</span></p></div>
  <div class="qrpanel">
