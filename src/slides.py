@@ -256,10 +256,6 @@ add("지금 모습", f'''<section class="paper fac">{head("지금 목장 · 2026
  <p class="fine" style="margin-top:18px">유가공체험시설은 아직 짓기 전입니다. 지금은 기존 착유장과 가공실에서 우유, 요거트, 치즈, 버터를 만듭니다.</p></section>''',
     "앞에서 보신 것은 계획이고, 이것이 지금 모습입니다. 지난 10월에 찍은 사진입니다. 착유 파이프라인은 중고 설비를 옮겨 와서 설치했고, 펌프에서 냉각탱크로 가는 구간은 아직 임시로 이어 두었습니다. 유가공체험시설은 아직 짓기 전이고, 지금은 기존 착유장과 가공실에서 만들고 있습니다. 있는 것부터 쓰면서 조금씩 바꿔 가고 있습니다.")
 
-add("기버터까지 애니메이션", f'''<section class="film"><video src="assets/dairy/ghee-film.mp4" poster="assets/dairy/ghee-poster.jpg" controls playsinline preload="metadata"></video>
- <div class="cap"><b>풀이 기버터가 되기까지 · 105초</b><span>목장에서 설계한 기계가 움직이는 모습 (애니메이션)</span></div></section>''',
-    "마지막으로 1분 45초짜리 애니메이션을 보시겠습니다. 초지에서 풀을 뜯은 소가 착유실에서 젖을 내고, 그 우유를 크림 분리기에 넣어 크림을 나누고, 크림에 유산균을 넣어 버터 교반기에서 버터를 만들고, 그 버터를 끓여 기버터를 만드는 과정입니다. 앞에서 보신, 목장에서 직접 설계하고 있는 기계들이 실제로 어떻게 움직이는지 보여 드리는 영상입니다.")
-
 add("창고동", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 초지법 시행규칙 제2조", "창고동")}
  <div class="fac-row"><figure><div class="pic r"><img src="assets/plan/prod_r3_c.jpg" alt=""></div><figcaption>3D 모형. 돌 외벽에 차량문 세 칸</figcaption></figure>
  <figure><div class="pic p"><img src="assets/plan/W-A01.jpg" alt=""></div><figcaption>평면도 (차고 3칸 · 관제센터실 · 공구 창고 · 목공실)</figcaption></figure></div>
