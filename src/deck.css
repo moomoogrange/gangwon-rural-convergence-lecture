@@ -305,3 +305,5 @@ table.cmp{width:100%;border-collapse:collapse;margin-top:24px;font-size:23px;lin
 .cover>.cover-text{position:relative;z-index:2}.cover>.qrpanel{z-index:2}
 .sp-photo{position:relative;overflow:hidden}
 .shot>.cap{z-index:2}
+/* 움직임 없이 바로 보이는 장 (18장) */
+.slide.play section.still,.play .still .fx{animation:none!important}

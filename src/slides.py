@@ -188,7 +188,7 @@ add("유가공 체험시설", f'''<section class="paper"><div class="twocol"><di
  <div><img src="{PH}plan.jpg" alt="" style="width:100%;border-radius:12px;border:2px solid var(--rule);background:#fff"><p class="fine" style="margin-top:12px">유가공 체험시설 평면도 (설계 진행 중)</p></div></div>{frieze(FARM_RUN)}</section>''',
     "그래서 저희 유가공실은 체험시설로 설계하고 있습니다. 솔직히 말씀드리면 허가는 아직 진행 중입니다. 근거 조문을 찾았다는 것이지, 다 끝났다는 이야기는 아닙니다. 방문하신 분들이 착유실 옆에서 우유가 요거트와 치즈와 버터가 되는 과정을 보고, 직접 해 볼 수 있게 합니다. 견학 복도와 견학 창, 체험실을 갖춥니다. 이름만 체험시설이 아니라, 법이 말하는 체험시설의 모습대로 짓는 것이 중요합니다. 담당 공무원이 보고 '이건 체험시설이 맞다'고 할 수 있어야 합니다.")
 
-add("퍼머컬처 설계", f'''<section class="paper"><div class="twocol perma"><div>{head("퍼머컬처 설계 · 무무목장이 하는 방법", "땅은 좌표 하나에서<br>읽기 시작합니다")}
+add("퍼머컬처 설계", f'''<section class="paper still"><div class="twocol perma"><div>{head("퍼머컬처 설계 · 무무목장이 하는 방법", "땅은 좌표 하나에서<br>읽기 시작합니다")}
  <ol class="psteps">
  <li><b>좌표</b>목장 한가운데 좌표 하나로 국토지리정보원 오픈API의 지도·항공사진을 불러옵니다</li>
  <li><b>지형</b>측량 등고선으로 5 m 간격 높이 격자를 만들어 경사와 물이 모이는 곳을 셉니다</li>
