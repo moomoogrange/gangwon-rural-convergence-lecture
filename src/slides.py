@@ -222,28 +222,28 @@ add("유가공체험시설", f'''<section class="paper fac">{head("무무목장 
     "그 옆이 유가공체험시설과 치즈숙성고입니다. 11미터에 36미터, 396제곱미터입니다. 원유 검수에서 살균, 충진, 치즈와 버터, 숙성까지 한 방향으로 흐르게 했습니다. 2층에는 견학 통로를 두어 방문하신 분이 위에서 과정을 내려다보게 합니다. 이 건물은 2호 가목, 유제품 가공을 체험할 수 있는 시설로 계획하고 있고, 그래서 고시 면적 1,000제곱미터 안에 들어갑니다.")
 
 add("유가공 설비 배치", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 유가공체험시설", "안에 들어갈 설비와 방 나눔")}
- <div class="fac-row"><figure><div class="pic r"><video src="assets/video/d-pl_whole_orbit.mp4" poster="assets/video/d-pl_whole_orbit.jpg" muted playsinline loop preload="auto"></video></div><figcaption>설비 3D 모형. 오른쪽 위가 2층 견학 통로, 아래가 출하 도크</figcaption></figure>
+ <div class="fac-row"><figure><div class="pic r"><video src="assets/video/c-plant.mp4" poster="assets/video/c-plant.jpg" muted playsinline loop preload="auto"></video></div><figcaption>설비 3D 모형. 오른쪽 위가 2층 견학 통로, 아래가 출하 도크</figcaption></figure>
  <figure><div class="pic p"><img src="assets/dairy/PL-09.jpg" alt=""></div><figcaption>장비 배치 평면도 PL-09 (원유 검수 → 살균 · 유가공 → 포장 · 출하 / 치즈 · 버터 → 숙성실)</figcaption></figure></div>
  <div class="fac-facts"><span class="law2">2호 가목 · 유제품 가공 체험</span><span>우유 · 할루미 · 크림과 버터 세 라인</span><span>500 L 배치 살균 63~65 ℃ 30분</span><span>설계 진행 중</span></div></section>''',
     "건물 안을 보시겠습니다. 왼쪽이 설비를 넣은 3D 모형이고 오른쪽이 장비 배치 평면도입니다. 원유가 들어와서 검수하고, 살균하고, 병에 담고, 포장해서 나가는 길이 한 방향으로만 흐릅니다. 사람과 우유가 거꾸로 다니지 않게 하는 것이 위생 설계의 기본입니다. 라인은 세 개입니다. 우유, 할루미 치즈, 크림과 버터입니다. 살균은 500리터 통에서 63도에서 65도로 30분 동안 천천히 합니다. 아직 설계를 다듬고 있는 단계입니다.")
 
 add("견학 통로", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 유가공체험시설", "손님은 2층에서 유리창으로 봅니다")}
- <div class="fac-row"><figure><div class="pic r"><video src="assets/video/d-pl_gallery.mp4" poster="assets/video/d-pl_gallery.jpg" muted playsinline loop preload="auto"></video></div><figcaption>2층 견학 통로 3D. 고정 유리창 너머로 아래 작업장을 내려다봅니다</figcaption></figure>
+ <div class="fac-row"><figure><div class="pic r"><video src="assets/video/c-gallery.mp4" poster="assets/video/c-gallery.jpg" muted playsinline loop preload="auto"></video></div><figcaption>2층 견학 통로 3D. 고정 유리창 너머로 아래 작업장을 내려다봅니다</figcaption></figure>
  <figure><div class="pic p"><img src="assets/dairy/PL-25.jpg" alt=""></div><figcaption>견학 통로 단면도 PL-25 (어른 · 아이 눈높이에서 작업대까지 보이게)</figcaption></figure></div>
  <div class="fac-facts"><span class="law2">체험시설의 모습</span><span>위생 구역에 들어가지 않음</span><span>견학창 여섯 칸 · 통로 1.5 × 23 m</span><span>설계 진행 중</span></div></section>''',
     "체험시설이라고 해서 손님이 위생 구역 안으로 들어오면 위생 관리가 안 됩니다. 그래서 손님은 2층 견학 통로로 다니고, 고정된 유리창 여섯 칸으로 아래 작업을 내려다봅니다. 원유 검수부터 살균, 병에 담기, 치즈와 버터 만들기까지 차례로 보입니다. 단면도에는 어른 눈높이와 아이 눈높이를 그려 넣고, 작업대까지 보이는지 확인했습니다. 법이 말하는 체험시설의 모습과 위생 기준을 같이 맞추는 자리입니다.")
 
 add("우유 라인과 치즈실", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 유가공체험시설", "우유 라인과 치즈 · 버터실")}
- <div class="fac-row"><figure><div class="pic r"><video src="assets/video/d-pl_milk_line.mp4" poster="assets/video/d-pl_milk_line.jpg" muted playsinline loop preload="auto"></video></div><figcaption>우유 라인 3D. 살균 탱크 → 충진 → 캡 → 라벨 → 냉장</figcaption></figure>
- <figure><div class="pic r"><video src="assets/video/d-pl_cheese_butter.mp4" poster="assets/video/d-pl_cheese_butter.jpg" muted playsinline loop preload="auto"></video></div><figcaption>치즈 · 버터 제조실 3D. 치즈 통, 압착기, 버터 교반기</figcaption></figure></div>
+ <div class="fac-row"><figure><div class="pic r"><video src="assets/video/c-milkline.mp4" poster="assets/video/c-milkline.jpg" muted playsinline loop preload="auto"></video></div><figcaption>우유 라인 3D. 살균 탱크 → 충진 → 캡 → 라벨 → 냉장</figcaption></figure>
+ <figure><div class="pic r"><video src="assets/video/c-cheese.mp4" poster="assets/video/c-cheese.jpg" muted playsinline loop preload="auto"></video></div><figcaption>치즈 · 버터 제조실 3D. 치즈 통, 압착기, 버터 교반기</figcaption></figure></div>
  <div class="fac-facts"><span>우유 · 그릭요거트</span><span>할루미 치즈</span><span>발효버터 · 기버터</span><span>설계 진행 중</span></div></section>''',
     "왼쪽은 우유 라인입니다. 살균한 우유를 병에 담고, 뚜껑을 닫고, 라벨을 붙여 냉장실로 보냅니다. 오른쪽은 치즈와 버터를 만드는 방입니다. 치즈 통에서 커드를 만들고 눌러서 할루미를 만들고, 크림은 교반기에 넣어 버터를 만듭니다.")
 
 add("직접 만드는 기계", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 유가공체험시설", "기계도 목장에서 설계합니다")}
  <div class="mach stepped">
-  <figure><div class="pic"><video src="assets/video/d-sep_section.mp4" poster="assets/video/d-sep_section.jpg" muted playsinline loop preload="auto"></video></div><figcaption>크림 분리기 단면 3D</figcaption></figure>
+  <figure><div class="pic"><video src="assets/video/c-separator.mp4" poster="assets/video/c-separator.jpg" muted playsinline loop preload="auto"></video></div><figcaption>크림 분리기 단면 애니메이션</figcaption></figure>
   <figure><div class="pic"><video src="assets/video/d-sep_assembly.mp4" poster="assets/video/d-sep_assembly.jpg" muted playsinline loop preload="auto"></video></div><figcaption>크림 분리기 분해 · 조립</figcaption></figure>
-  <figure><div class="pic"><video src="assets/video/d-churn.mp4" poster="assets/video/d-churn.jpg" muted playsinline loop preload="auto"></video></div><figcaption>버터 교반기 단면 3D</figcaption></figure>
+  <figure><div class="pic"><video src="assets/video/c-churn.mp4" poster="assets/video/c-churn.jpg" muted playsinline loop preload="auto"></video></div><figcaption>버터 교반기 애니메이션</figcaption></figure>
   <figure><div class="pic"><video src="assets/video/d-vat.mp4" poster="assets/video/d-vat.jpg" muted playsinline loop preload="auto"></video></div><figcaption>요거트 · 치즈 자켓 통 3D</figcaption></figure></div>
  <div class="fac-facts"><span>부품 제작 도면 · 3D 파일까지</span><span>가공 공장에 맡겨 제작 예정</span><span>설계 · 검토 중</span></div></section>''',
     "작은 목장에 맞는 크기의 유가공 기계는 사기 어렵거나 너무 비쌉니다. 그래서 크림 분리기, 버터 교반기, 요거트와 치즈를 만드는 자켓 통은 목장에서 직접 설계하고 있습니다. 부품 하나하나의 제작 도면과 3D 파일까지 만들어서 가공 공장에 맡길 계획입니다. 아직 설계와 검토 중입니다.")
