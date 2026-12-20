@@ -297,9 +297,9 @@ table.cmp{width:100%;border-collapse:collapse;margin-top:24px;font-size:23px;lin
 .cmp tbody th{width:240px;font-weight:700;color:var(--a1);white-space:nowrap}
 .cmp small{display:block;font-size:18px;color:var(--dim);margin-top:3px}
 .cmp b{color:var(--star)}
-.cmp tr.g th,.cmp tr.g td{background:var(--b5)}
-.cmp tr.g.sub td{font-size:20px;color:var(--dim);padding-top:4px}
-.cmp tr.b th{color:var(--c1)}
+.cmp tr.cg th,.cmp tr.cg td{background:var(--b5)}
+.cmp tr.cg.sub td{font-size:20px;color:var(--dim);padding-top:4px}
+.cmp tr.cb th{color:var(--c1)}
 .cmp-wrap .fine{font-size:20px;margin-top:18px;color:var(--dim)}
 /* 배경 동영상 (친환경축산 발표와 같은 방식) */
 .bgv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;z-index:0}
@@ -309,6 +309,7 @@ table.cmp{width:100%;border-collapse:collapse;margin-top:24px;font-size:23px;lin
 .shot>.cap{z-index:2}
 /* 움직임 없이 바로 보이는 장 (18장) */
 .slide.play section.still,.play .still .fx{animation:none!important}
+.cmp thead th small{color:var(--paper)}
 </style></head><body><svg xmlns="http://www.w3.org/2000/svg" style="display:none">
 <symbol id="f-01" viewBox="0 0 96 96"><title>01 창고</title><rect width="96" height="96" fill="#E4F2D8"/><path d="M48 16 L96 48 L0 48 Z" fill="#6FA98B"/><rect x="8" y="48" width="80" height="48" fill="#2C6349"/><rect x="32" y="64" width="32" height="32" fill="#E4F2D8"/><rect x="46" y="64" width="4" height="32" fill="#2C6349"/></symbol>
 <symbol id="f-02" viewBox="0 0 96 96"><title>02 울타리</title><rect width="96" height="96" fill="#E4F2D8"/><rect y="48" width="96" height="8" fill="#2C6349"/><rect y="72" width="96" height="8" fill="#2C6349"/><rect x="8" y="40" width="8" height="56" fill="#6FA98B"/><rect x="32" y="40" width="8" height="56" fill="#6FA98B"/><rect x="56" y="40" width="8" height="56" fill="#6FA98B"/><rect x="80" y="40" width="8" height="56" fill="#6FA98B"/></symbol>
@@ -522,17 +523,17 @@ table.cmp{width:100%;border-collapse:collapse;margin-top:24px;font-size:23px;lin
  <table class="cmp">
   <thead><tr><th>땅</th><th>전용</th><th>농촌 카페<small>(휴게음식점·제과점)</small></th><th>판매장</th><th>가공·체험 시설</th></tr></thead>
   <tbody>
-   <tr class="g"><th>초지<small>초지조성허가 받은 땅</small></th><td><b>불요</b> · 부대시설이면<small>그 밖은 초지전용 (법 §23)</small></td><td><b>○</b> 체험·간이휴게시설 안에서<small>건물 용도·영업 시설은 건축법이 정함</small></td><td><b>○</b> 축산물 판매시설</td><td><b>○</b> 유제품·육류·알류 가공 체험</td></tr>
-   <tr class="g sub"><td colspan="5">축산업 허가·등록 농장에 딸린 것, 체험·경관·휴게 시설 합계 1,000㎡ 이하 (시행규칙 §2 2호, 장관 고시) · 구조물 설치는 시장·군수 허가 (법 §21①)</td></tr>
+   <tr class="cg"><th>초지<small>초지조성허가 받은 땅</small></th><td><b>불요</b> · 부대시설이면<small>그 밖은 초지전용 (법 §23)</small></td><td><b>○</b> 체험·간이휴게시설 안에서<small>건물 용도·영업 시설은 건축법이 정함</small></td><td><b>○</b> 축산물 판매시설</td><td><b>○</b> 유제품·육류·알류 가공 체험</td></tr>
+   <tr class="cg sub"><td colspan="5">축산업 허가·등록 농장에 딸린 것, 체험·경관·휴게 시설 합계 1,000㎡ 이하 (시행규칙 §2 2호, 장관 고시) · 구조물 설치는 시장·군수 허가 (법 §21①)</td></tr>
    <tr><th>농지 · 농업진흥구역</th><td>허가 (§34)<small>가공시설·농업인 주택은 신고 (§35)</small></td><td><b>○</b> 농업인·농업법인<small>자기 농산물 원료 · 체험객 대상 · 부지 1천㎡ 미만</small></td><td><b>○</b> 자기 농산물·가공품<small>체험 연계 1천㎡ 미만</small></td><td><b>○</b> 국내산 가공시설<small>부지 3만㎡ 미만 (영 §29②)</small></td></tr>
    <tr><th>농지 · 농업보호구역</th><td>허가 (§34) · 신고 (§35)</td><td><b>○</b> 진흥구역과 같은 조건<small>법 §32②1 · 일반음식점은 ✕</small></td><td><b>○</b> 소매점 1천㎡ 미만<small>영 §30②</small></td><td><b>○</b> 진흥구역 기준 + 관광농원<small>3만㎡ 미만 (영 §30①)</small></td></tr>
    <tr><th>농지 · 진흥지역 밖</th><td>허가 (§34) · 신고 (§35)</td><td colspan="3">용도지역이 정합니다 · 계획관리 <b>○</b> · 생산관리 <b>조례</b> · 보전관리·농림 <b>✕</b> (국토계획법 시행령 별표 18~21)</td></tr>
-   <tr class="b"><th>산지 · 임업용산지</th><td>허가 (§14)<small>창고·가공시설은 신고 (§15)</small></td><td><b>✕</b><small>관광농원 3만㎡ 미만으로만</small></td><td><b>✕</b><small>관광농원 안에서</small></td><td><b>○</b> 농림어업인 가공·창고<small>3천㎡ 미만 (영 §12⑤)</small></td></tr>
-   <tr class="b"><th>산지 · 공익용산지</th><td>허가 (§14)</td><td><b>✕</b></td><td><b>✕</b></td><td><b>✕</b><small>주택 등만 (§12②)</small></td></tr>
-   <tr class="b"><th>산지 · 준보전산지</th><td>허가 (§14) · 신고 (§15)</td><td colspan="3">산지관리법 제한 없음, 용도지역이 정합니다 (위 진흥지역 밖 농지와 같음)</td></tr>
+   <tr class="cb"><th>산지 · 임업용산지</th><td>허가 (§14)<small>창고·가공시설은 신고 (§15)</small></td><td><b>✕</b><small>관광농원 3만㎡ 미만으로만</small></td><td><b>✕</b><small>관광농원 안에서</small></td><td><b>○</b> 농림어업인 가공·창고<small>3천㎡ 미만 (영 §12⑤)</small></td></tr>
+   <tr class="cb"><th>산지 · 공익용산지</th><td>허가 (§14)</td><td><b>✕</b></td><td><b>✕</b></td><td><b>✕</b><small>주택 등만 (§12②)</small></td></tr>
+   <tr class="cb"><th>산지 · 준보전산지</th><td>허가 (§14) · 신고 (§15)</td><td colspan="3">산지관리법 제한 없음, 용도지역이 정합니다 (위 진흥지역 밖 농지와 같음)</td></tr>
   </tbody>
  </table>
- <p class="fine">농촌 카페: 농지법 시행령 제29조제7항제8호나목2) (2026. 7. 28. 개정). 참고용입니다. 내기 전에 현행 조문과 시·군에 확인하십시오.</p></section><div class="pg">36</div></div>
+ <p class="fine">농촌 카페: 농지법 시행령 제29조제7항제8호나목2) (2026. 7. 28. 개정). 참고용입니다. 내기 전에 현행 조문을 다시 확인하십시오.</p></section><div class="pg">36</div></div>
 <div class="slide" data-i="36" data-t="4장 · 혼자서는 안 되는 일"><section class="divider"><div class="dv-grid land"><div class="tgrid" style="grid-template-columns:repeat(4,1fr)"><svg><use href="#f-20"/></svg><svg><use href="#f-64"/></svg><svg><use href="#f-63"/></svg><svg><use href="#f-110"/></svg><svg><use href="#f-109"/></svg><svg><use href="#f-57"/></svg><svg><use href="#f-20"/></svg><svg><use href="#f-63"/></svg><svg><use href="#f-64"/></svg><svg><use href="#f-57"/></svg><svg><use href="#f-110"/></svg><svg><use href="#f-109"/></svg><svg><use href="#f-20"/></svg><svg><use href="#f-64"/></svg><svg><use href="#f-63"/></svg><svg><use href="#f-110"/></svg><svg><use href="#f-109"/></svg><svg><use href="#f-57"/></svg><svg><use href="#f-20"/></svg><svg><use href="#f-63"/></svg></div></div>
  <div class="dv-text"><div class="big-num">04</div><h2>혼자서는<br>안 되는 일</h2><p>법을 현실로 만드는 한국초지협회</p></div></section><div class="pg">37</div></div>
 <div class="slide" data-i="37" data-t="법이 있어도 현장은"><section class="paper"><div class="kicker">법이 있어도</div><h2>현장에서는 그 법이<br>잘 쓰이지 않습니다</h2>
