@@ -284,3 +284,18 @@ b.hl.fx-mark{background:linear-gradient(transparent 62%,rgba(143,203,119,.45) 62
 .qr-deck img{width:86px;height:86px;border-radius:6px}
 .qr-deck span{font-size:20px;color:#34425F}
 .qsteps code{white-space:nowrap;display:inline-block;margin-top:4px}
+/* 세 법 비교표 */
+.cmp-wrap{padding:70px 110px 110px}
+.cmp-wrap h2{font-family:P,sans-serif;font-weight:700;font-size:52px}
+.cmp-wrap .kicker{margin-bottom:12px}
+table.cmp{width:100%;border-collapse:collapse;margin-top:24px;font-size:23px;line-height:1.28}
+.cmp th,.cmp td{border-bottom:1px solid var(--rule2);padding:9px 12px;text-align:left;vertical-align:top}
+.cmp thead th{background:var(--a1);color:var(--paper);font-size:24px;font-weight:700}
+.cmp thead th small{display:block;font-size:18px;font-weight:400;opacity:.85}
+.cmp tbody th{width:240px;font-weight:700;color:var(--a1);white-space:nowrap}
+.cmp small{display:block;font-size:18px;color:var(--dim);margin-top:3px}
+.cmp b{color:var(--star)}
+.cmp tr.g th,.cmp tr.g td{background:var(--b5)}
+.cmp tr.g.sub td{font-size:20px;color:var(--dim);padding-top:4px}
+.cmp tr.b th{color:var(--c1)}
+.cmp-wrap .fine{font-size:20px;margin-top:18px;color:var(--dim)}
