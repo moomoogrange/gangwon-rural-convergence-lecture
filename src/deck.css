@@ -308,12 +308,16 @@ table.cmp{width:100%;border-collapse:collapse;margin-top:24px;font-size:23px;lin
 /* 움직임 없이 바로 보이는 장 (18장) */
 .slide.play section.still,.play .still .fx{animation:none!important}
 .cmp thead th small{color:var(--paper)}
-.cv-logo.round{height:200px;top:40px;filter:drop-shadow(0 0 6px rgba(255,255,255,.55))}
-/* 환영 장: 참석 20곳 */
-.welcome{padding:70px 110px 90px}
-.welcome h2{font-size:64px;margin-bottom:8px}
-.gwgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px 22px;margin-top:34px}
-.gw{background:#fff;border:2px solid var(--rule);border-radius:12px;padding:14px 18px;display:flex;flex-direction:column;gap:2px;min-height:0}
-.gw b{font-size:27px;color:var(--a1);line-height:1.2}
-.gw span{font-size:22px;color:var(--a3);font-weight:700}
-.gw i{font-style:normal;font-size:19px;color:var(--dim)}
+.cv-logo.round{height:200px;top:40px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.45))}
+/* 환영 장: 참석 20곳, 시·군별 */
+.welcome{padding:60px 100px 80px}
+.welcome h2{font-size:60px;margin-bottom:4px}
+.gwgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px 14px;margin-top:26px}
+.gw,.gwc{border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;min-height:118px}
+.gw{background:#fff;border:2px solid var(--rule)}
+.gw b{font-size:23px;color:var(--a1);line-height:1.2}
+.gw span{font-size:18px;color:var(--a3);font-weight:700}
+.gw i{font-style:normal;font-size:17px;color:var(--dim)}
+.gwc{background:var(--a1);justify-content:center}
+.gwc b{font-size:40px;color:var(--paper);line-height:1.1}
+.gwc span{font-size:19px;color:var(--b3);font-weight:700}

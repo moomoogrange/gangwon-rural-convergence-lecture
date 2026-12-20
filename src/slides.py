@@ -77,7 +77,7 @@ def add(toc, html, note):
 # ═════════════ 여는 부분 ═════════════
 
 add("표지", f'''<section class="cover" style="background-image:linear-gradient(180deg,rgba(20,44,32,0) 25%,rgba(20,44,32,.92) 80%),url({PH}summer.jpg)">{bgv("maebong-pasture-drone", "summer")}<div class="bgshade" style="background:linear-gradient(180deg,rgba(20,44,32,0) 25%,rgba(20,44,32,.92) 80%)"></div>
- <img class="cv-logo round" src="{PH}moomoo-logo-clear.png" alt="무무목장">
+ <img class="cv-logo round" src="{PH}moomoo-logo-cream.png" alt="무무목장">
  <div class="cover-text"><div class="kicker light">강원청년융복합협의체 연말총회 · 무무목장 사례 견학 특강</div>
  <h1><small>사장님 땅은</small><br><b class="hl" style="color:var(--b3)">농지입니까, 산지입니까?</b></h1>
  <p class="sub">가공장·체험장 허가는 여기서 갈립니다 · 60년 된 목장을 이어받은 무무목장 이야기</p>
@@ -86,7 +86,7 @@ add("표지", f'''<section class="cover" style="background-image:linear-gradient
     "안녕하십니까. 강원도 태백 매봉산, 해발 1,000미터에서 저지 젖소를 키우는 무무목장의 박요셉입니다. 한국초지협회 사무총장 일도 맡고 있습니다. 강원청년융복합협의체 연말총회에 저희 목장을 견학 장소로 골라 주셔서 고맙습니다. 어제 영월에서 늦게까지 함께하시고 이 높은 곳까지 올라오시느라 고생하셨습니다. 방금 목장을 잠깐 둘러보셨는데, 이제 그 땅에 여러 이야기를 나누려고 합니다. 오늘 강의는 질문으로 시작합니다. 사장님 땅은 농지입니까, 산지입니까? 6차산업을 하면서 가공장이나 체험장을 지을 수 있느냐는, 인증서보다 이 질문에서 먼저 갈렸습니다. 저도 6차산업 인증을 받았습니다. 인증이 쓸모없다는 이야기가 아닙니다. 인증을 받고 실제로 일을 하려고 하니, 그다음에 따져야 할 것이 땅에 적용되는 법이었다는 이야기입니다. 저희 땅은 농지도 산지도 아닌 초지였습니다. 30분 동안 제가 겪은 그대로 말씀드리고, 이어서 20분 동안 사장님들 사업 이야기로 묻고 답하겠습니다.")
 
 add("환영합니다", f'''<section class="paper welcome"><div class="kicker">강원청년융복합협의체 연말총회 · 2026. 12. 21.</div><h2>무무목장에 오신 것을 환영합니다</h2>
- <div class="gwgrid"><div class="gw"><b>너래안</b><span>송주희</span><i>참기름 · 들기름</i></div><div class="gw"><b>프레올</b><span>정희정</span><i>김치 · 절임배추 · 양상추</i></div><div class="gw"><b>코스모블루베리</b><span>김원경</span><i>블루베리 · 잼 · 체험</i></div><div class="gw"><b>코스모블루베리</b><span>김원희</span><i>블루베리 · 잼 · 체험</i></div><div class="gw"><b>밭멍</b><span>김지현</span><i>퍼머컬처 체험</i></div><div class="gw"><b>정선어린농장</b><span>여정구</span><i>찐옥수수</i></div><div class="gw"><b>오월에프엔비</b><span>정예진</span><i>방울토마토잼</i></div><div class="gw"><b>펀치스</b><span>신대근</span><i>시래기</i></div><div class="gw"><b>바트로</b><span>조혜원</span><i>사과 · 사과즙 · 체험</i></div><div class="gw"><b>옥빵맨</b><span>장하다</span><i>옥수수빵</i></div><div class="gw"><b>양양킹버섯</b><span>이창근</span><i>버섯 밀키트</i></div><div class="gw"><b>홍미영</b><span>이금호</span><i>체험</i></div><div class="gw"><b>여로</b><span>한진욱</span><i>전통주</i></div><div class="gw"><b>브레드메밀</b><span>최효주</span><i>메밀 빵</i></div><div class="gw"><b>일리아팜</b><span>김준희</span><i>포도</i></div><div class="gw"><b>밭</b><span>이미소</span><i>감자빵</i></div><div class="gw"><b>소이온정</b><span>김도희</span><i>약과</i></div><div class="gw"><b>그린스프레드</b><span>이규호</span><i>스테비아토마토</i></div><div class="gw"><b>녹색시간 · 숲으로간개구리</b><span>장원기</span><i>정원 · 체험</i></div><div class="gw"><b>우노팜</b><span>남궁은옥</span><i>콩 선식</i></div></div></section>''',
+ <div class="gwgrid"><div class="gwc"><b>춘천</b><span>5곳</span></div><div class="gw"><b>여로</b><span>한진욱 · 신동면</span><i>전통주</i></div><div class="gw"><b>밭</b><span>이미소 · 신북읍</span><i>감자빵</i></div><div class="gw"><b>그린스프레드</b><span>이규호</span><i>스테비아토마토</i></div><div class="gw"><b>녹색시간 · 숲으로간개구리</b><span>장원기</span><i>정원 · 체험</i></div><div class="gw"><b>우노팜</b><span>남궁은옥</span><i>콩 선식</i></div><div class="gwc"><b>화천</b><span>3곳</span></div><div class="gw"><b>너래안</b><span>송주희 · 간동면</span><i>참기름 · 들기름</i></div><div class="gw"><b>오월에프엔비</b><span>정예진 · 간동면</span><i>방울토마토잼</i></div><div class="gw"><b>바트로</b><span>조혜원</span><i>사과 · 사과즙 · 체험</i></div><div class="gwc"><b>횡성</b><span>1곳</span></div><div class="gw"><b>프레올</b><span>정희정 · 둔내면</span><i>김치 · 절임배추 · 양상추</i></div><div class="gwc"><b>영월</b><span>3곳</span></div><div class="gw"><b>밭멍</b><span>김지현 · 상동읍</span><i>퍼머컬처 체험</i></div><div class="gw"><b>브레드메밀</b><span>최효주</span><i>메밀 빵</i></div><div class="gw"><b>일리아팜</b><span>김준희 · 영월읍</span><i>포도</i></div><div class="gwc"><b>정선</b><span>1곳</span></div><div class="gw"><b>정선어린농장</b><span>여정구 · 임계면</span><i>찐옥수수</i></div><div class="gwc"><b>양구</b><span>1곳</span></div><div class="gw"><b>펀치스</b><span>신대근 · 해안면</span><i>시래기</i></div><div class="gwc"><b>양양</b><span>1곳</span></div><div class="gw"><b>양양킹버섯</b><span>이창근 · 손양면</span><i>버섯 밀키트</i></div><div class="gwx"></div><div class="gwx"></div><div class="gwc"><b>강원</b><span>5곳</span></div><div class="gw"><b>코스모블루베리</b><span>김원경</span><i>블루베리 · 잼 · 체험</i></div><div class="gw"><b>코스모블루베리</b><span>김원희</span><i>블루베리 · 잼 · 체험</i></div><div class="gw"><b>옥빵맨</b><span>장하다</span><i>옥수수빵</i></div><div class="gw"><b>홍미영</b><span>이금호</span><i>체험</i></div><div class="gw"><b>소이온정</b><span>김도희</span><i>약과</i></div></div></section>''',
     "오늘 오신 스무 분, 스무 곳의 이름을 화면에 모셨습니다. 기름, 김치, 잼, 빵, 전통주를 만드시는 분, 체험 농장을 하시는 분이 함께 계십니다. 오늘 이야기는 이분들 사업에서 실제로 부딪히는 땅과 건물, 영업 허가 문제에 맞춰 드리겠습니다.")
 
 add("여는 질문", f'''<section class="ink center"><div class="ask-hand">✋</div>
@@ -210,13 +210,13 @@ add("마스터플랜 시설", f'''<section class="paper">{head("무무목장 마
     "지금부터 저희 마스터플랜에서 초지법 시행규칙 제2조로 지으려는 시설을 하나씩 보여 드리겠습니다. 모두 여덟 동입니다. 착유동, 창고동, 건초창고, 직원동, 퇴비 부숙동은 1호, 가축 사육에 필요한 기본 부대시설입니다. 유가공체험시설, 카페 겸 판매장, 전망대는 2호, 체험과 경관과 간이휴게 시설입니다. 차이가 있습니다. 2호 시설은 장관 고시로 합쳐서 1,000제곱미터 이하여야 하고, 1호 시설은 그 면적에 들어가지 않습니다. 그래서 같은 유가공이라도 만드는 공간과 체험하는 공간을 어떻게 나누느냐가 설계에서 중요합니다. 지금 저희 계획은 2호 면적이 1,000제곱미터를 조금 넘어서, 면적을 세는 방법과 숙성고 크기를 다시 맞춰 보고 있습니다. 모두 실측과 인허가 전의 계획안이라는 점을 먼저 말씀드립니다.")
 
 add("착유동", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 초지법 시행규칙 제2조", "착유동")}
- <div class="fac-row"><figure><div class="pic r"><img src="assets/plan/prod_r3_a2.jpg" alt=""></div><figcaption>생산공간 3D 모형. 착유동은 유가공체험시설과 연결 통로로 이어집니다</figcaption></figure>
+ <div class="fac-row"><figure><div class="pic r"><video src="assets/video/b-milking.mp4" poster="assets/video/b-milking.jpg" muted playsinline loop preload="auto"></video></div><figcaption>생산공간 3D 모형. 착유동은 유가공체험시설과 연결 통로로 이어집니다</figcaption></figure>
  <figure><div class="pic p"><img src="assets/plan/M-A01.jpg" alt=""></div><figcaption>평면도 A안 (착유실 · 원유실 · 기계실)</figcaption></figure></div>
  <div class="fac-facts"><span class="law">시행규칙 제2조 1호 · 착유실</span><span>황지동 287-71</span><span>9 × 16 m · 144㎡</span><span>공사 2단계</span><span>계획안 · 실측과 인허가 전</span></div></section>''',
     "먼저 젖을 짜는 착유동입니다. 9미터에 16미터, 144제곱미터입니다. 착유실, 원유실, 기계실로 나뉩니다. 시행규칙 제2조 1호의 착유실이라 전용이 필요 없고, 고시 면적 1,000제곱미터에도 들어가지 않습니다. 짠 우유는 연결 통로로 바로 옆 유가공체험시설로 갑니다.")
 
 add("유가공체험시설", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 초지법 시행규칙 제2조", "유가공체험시설 + 치즈숙성고")}
- <div class="fac-row"><figure><div class="pic r"><img src="assets/plan/prod_r3_d4.jpg" alt=""></div><figcaption>3D 모형. 북쪽 끝이 치즈숙성고, 옆으로 출하 도크</figcaption></figure>
+ <div class="fac-row"><figure><div class="pic r"><video src="assets/video/b-dairy.mp4" poster="assets/video/b-dairy.jpg" muted playsinline loop preload="auto"></video></div><figcaption>3D 모형. 북쪽 끝이 치즈숙성고, 옆으로 출하 도크</figcaption></figure>
  <figure><div class="pic p"><img src="assets/plan/P-A01.jpg" alt=""></div><figcaption>평면도 (원유 검수 → 살균 · 충진 → 치즈 · 버터 → 숙성)</figcaption></figure></div>
  <div class="fac-facts"><span class="law2">시행규칙 제2조 2호 가목 · 유제품 가공 체험</span><span>황지동 287-71</span><span>11 × 36 m · 396㎡</span><span>공사 2단계</span><span>계획안 · 실측과 인허가 전</span></div></section>''',
     "그 옆이 유가공체험시설과 치즈숙성고입니다. 11미터에 36미터, 396제곱미터입니다. 원유 검수에서 살균, 충진, 치즈와 버터, 숙성까지 한 방향으로 흐르게 했습니다. 2층에는 견학 통로를 두어 방문하신 분이 위에서 과정을 내려다보게 합니다. 이 건물은 2호 가목, 유제품 가공을 체험할 수 있는 시설로 계획하고 있고, 그래서 고시 면적 1,000제곱미터 안에 들어갑니다.")
@@ -257,25 +257,25 @@ add("지금 모습", f'''<section class="paper fac">{head("지금 목장 · 2026
     "앞에서 보신 것은 계획이고, 이것이 지금 모습입니다. 지난 10월에 찍은 사진입니다. 착유 파이프라인은 중고 설비를 옮겨 와서 설치했고, 펌프에서 냉각탱크로 가는 구간은 아직 임시로 이어 두었습니다. 유가공체험시설은 아직 짓기 전이고, 지금은 기존 착유장과 가공실에서 만들고 있습니다. 있는 것부터 쓰면서 조금씩 바꿔 가고 있습니다.")
 
 add("창고동", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 초지법 시행규칙 제2조", "창고동")}
- <div class="fac-row"><figure><div class="pic r"><img src="assets/plan/prod_r3_c.jpg" alt=""></div><figcaption>3D 모형. 돌 외벽에 차량문 세 칸</figcaption></figure>
+ <div class="fac-row"><figure><div class="pic r"><video src="assets/video/b-workshop.mp4" poster="assets/video/b-workshop.jpg" muted playsinline loop preload="auto"></video></div><figcaption>3D 모형. 돌 외벽에 차량문 세 칸</figcaption></figure>
  <figure><div class="pic p"><img src="assets/plan/W-A01.jpg" alt=""></div><figcaption>평면도 (차고 3칸 · 관제센터실 · 공구 창고 · 목공실)</figcaption></figure></div>
  <div class="fac-facts"><span class="law">시행규칙 제2조 1호 · 창고 · 차고</span><span>황지동 287-71</span><span>10 × 30 m · 300㎡</span><span>공사 1단계</span><span>계획안 · 실측과 인허가 전</span></div></section>''',
     "창고동은 가장 먼저 짓습니다. 10미터에 30미터, 300제곱미터입니다. 차고 세 칸, 공구 창고, 목공실, 목장을 지켜보는 관제센터실이 들어갑니다. 1호의 창고라 전용 없이 짓습니다.")
 
 add("건초창고", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 초지법 시행규칙 제2조", "건초창고")}
- <div class="fac-row"><figure><div class="pic r"><img src="assets/plan/prod_r3_e3.jpg" alt=""></div><figcaption>3D 모형. 큰 문으로 트랙터가 드나듭니다</figcaption></figure>
+ <div class="fac-row"><figure><div class="pic r"><video src="assets/video/b-barn.mp4" poster="assets/video/b-barn.jpg" muted playsinline loop preload="auto"></video></div><figcaption>3D 모형. 큰 문으로 트랙터가 드나듭니다</figcaption></figure>
  <figure><div class="pic p"><img src="assets/plan/B-A01.jpg" alt=""></div><figcaption>평면도 (건초 자리 두 칸 · 가운데 차량 통로)</figcaption></figure></div>
  <div class="fac-facts"><span class="law">시행규칙 제2조 1호 · 건초사</span><span>황지동 287-71</span><span>약 600㎡</span><span>공사 3단계</span><span>계획안 · 실측과 인허가 전</span></div></section>''',
     "태백은 겨울이 여섯 달입니다. 그동안 먹일 건초를 쌓아 두는 건초창고입니다. 약 600제곱미터, 건초 자리 두 칸 사이로 트랙터가 지나갑니다. 1호의 건초사입니다.")
 
 add("직원동", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 초지법 시행규칙 제2조", "직원동")}
- <div class="fac-row"><figure><div class="pic r"><img src="assets/plan/prod_r3_e2.jpg" alt=""></div><figcaption>3D 모형. 2층 돌집</figcaption></figure>
+ <div class="fac-row"><figure><div class="pic r"><video src="assets/video/b-staff.mp4" poster="assets/video/b-staff.jpg" muted playsinline loop preload="auto"></video></div><figcaption>3D 모형. 2층 돌집</figcaption></figure>
  <figure><div class="pic p"><img src="assets/plan/S-A02.jpg" alt=""></div><figcaption>1층 평면도 (다목적실 · 주방 · 숙소 · 탈의실)</figcaption></figure></div>
  <div class="fac-facts"><span class="law">시행규칙 제2조 1호 · 관리사</span><span>황지동 287-71</span><span>2층</span><span>공사 4단계</span><span>계획안 · 실측과 인허가 전</span></div></section>''',
     "일하는 사람이 머물고 밥을 먹는 직원동입니다. 2층 돌집으로 1층에 식당을 겸한 다목적실과 주방, 2층에 숙소를 둡니다. 1호의 관리사로 계획했습니다.")
 
 add("퇴비 부숙동", f'''<section class="paper fac">{head("무무목장 마스터플랜 · 초지법 시행규칙 제2조", "퇴비 부숙동")}
- <div class="fac-row"><figure><div class="pic r"><img src="assets/plan/compost_t2_3.jpg" alt=""></div><figcaption>3D 모형. 지붕을 걷고 위에서 본 모습</figcaption></figure>
+ <div class="fac-row"><figure><div class="pic r"><video src="assets/video/b-compost.mp4" poster="assets/video/b-compost.jpg" muted playsinline loop preload="auto"></video></div><figcaption>3D 모형. 지붕을 걷고 위에서 본 모습</figcaption></figure>
  <figure><div class="pic p"><img src="assets/plan/T-A02.jpg" alt=""></div><figcaption>평면도 (갑산우사에서 밀어 넣고 서쪽으로 꺼냄)</figcaption></figure></div>
  <div class="fac-facts"><span class="law">시행규칙 제2조 1호 · 가축분뇨 처리시설</span><span>황지동 287-71</span><span>23 × 13 m · 299㎡</span><span>우사 남쪽 벽에 붙임</span><span>계획안 · 실측과 인허가 전</span></div></section>''',
     "퇴비 부숙동입니다. 우사 남쪽 벽에 붙여 23미터에 13미터로 짓습니다. 우사에서 분뇨를 밀어 넣으면 기계가 뒤집으며 서쪽 끝으로 보내고, 거기서 트랙터로 꺼냅니다. 다 익은 퇴비는 다시 초지로 돌아갑니다. 1호의 가축분뇨 처리시설입니다.")
