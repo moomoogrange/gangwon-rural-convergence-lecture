@@ -77,7 +77,7 @@ def add(toc, html, note):
 # ═════════════ 여는 부분 ═════════════
 
 add("표지", f'''<section class="cover" style="background-image:linear-gradient(180deg,rgba(20,44,32,0) 25%,rgba(20,44,32,.92) 80%),url({PH}summer.jpg)">{bgv("maebong-pasture-drone", "summer")}<div class="bgshade" style="background:linear-gradient(180deg,rgba(20,44,32,0) 25%,rgba(20,44,32,.92) 80%)"></div>
- <img class="cv-logo" src="{PH}kga.png" alt="">
+ <img class="cv-logo round" src="{PH}moomoo-logo.png" alt="무무목장">
  <div class="cover-text"><div class="kicker light">강원청년융복합협의체 연말총회 · 무무목장 사례 견학 특강</div>
  <h1><small>사장님 땅은</small><br><b class="hl" style="color:var(--b3)">농지입니까, 산지입니까?</b></h1>
  <p class="sub">가공장·체험장 허가는 여기서 갈립니다 · 60년 된 목장을 이어받은 무무목장 이야기</p>
